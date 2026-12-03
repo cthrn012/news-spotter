@@ -1,5 +1,86 @@
 [
  {
+  "id": "400b8ad38041",
+  "title": "Stocks Fall as Bitcoin Rout Spurs Flight From Risk: Markets Wrap",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGVtZDNhX2dKb01pcmpEOGhoalg5aUoyNGZBZDZDQUlFb3ZxdDhHS3lKc1RRNERtbS1qTjNvdEI0TnlwRFhmdHlHZUZXcGtBWDdtQ3dWbldQSHJUMVV5bWc5bnNWWkxDNmp4MXNYa1d6Q1VBNFdtNzVhREtGNW9zUXViWHNTb090eWRqWmN2MTJJRnFkQXc?oc=5",
+  "source": "Bloomberg.com",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-02T22:03:46Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "1b1e3013190a",
+  "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+  "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-02T21:37:38Z",
+  "summary": "Snowflake is expanding in artificial intelligence, and it's bringing its software to the Oracle cloud next.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "7d09683bd2bd",
+  "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+  "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+  "source": "CNBC",
+  "feed": "CNBC · Technology",
+  "published": "2026-12-02T21:28:43Z",
+  "summary": "NSA urges faster post-quantum cryptography upgrades as frontier AI research raises new questions about long-term encryption security",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "4061e774eaf8",
+  "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+  "url": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
+  "source": "CNBC",
+  "feed": "CNBC · Technology",
+  "published": "2026-12-02T21:05:01Z",
+  "summary": "Twitch CEO Dan Clancy said he plans to step down from the role but will remain until his successor joins.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "5d65999c774f",
+  "title": "10 Most Popular AI Stocks on Wall Street Right Now",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYXpzX0tNX1dudXJsQjhBVlNRNnU0dFQ3LUl1N0RKSFRmTlUyZklMbXdhVnB6TUEtMjBISkI2eXg1SXlObGdMYTctdTJJYWQ0cktjSmRadHRLQjZfRHdUZ3NjaVdXc00ybHNBTDQzX3NlQmdLQ2s4VVJ3Y0lLRk9UbGJ1cVR3TFBIWjhLRmV0VXpkd1FI?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-02T19:55:43Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "3085fee16341",
+  "title": "We Analyzed 13F Filings: 5 Most Popular AI Stocks on Wall Street",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONEdQRElfTGVBSEQ2ZnpPb2d3ZU5OVmZDT1lFRzd3Tk1RcFlIMGFVUG5DNkhFb2JSR1pUbE01YVpMR2dGUE5kMnlpSDBtM3FXUlJUVW5La2IxN1ZVZmNFbG9zMkVqTFpKdU5WcjZhbVh2dFc0ODJiZVNtQ3lsdW83ZzZyNVlBSHhWNWZ6YUMwMk5EbFFuX2tr?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-02T19:50:52Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
   "id": "3345225bde76",
   "title": "I’m uncomfortable with this market. Three stocks that can weather the turmoil",
   "url": "https://www.cnbc.com/2026/12/02/im-uncomfortable-with-this-market-three-stocks-that-can-weather-the-turmoil.html",
