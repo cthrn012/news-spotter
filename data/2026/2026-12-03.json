@@ -1,5 +1,85 @@
 [
  {
+  "id": "a27dc959c806",
+  "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+  "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+  "source": "CNBC",
+  "feed": "CNBC · Technology",
+  "published": "2026-12-03T23:53:46Z",
+  "summary": "Amazon and Nvidia are expanding access to open AI models as U.S. companies compete for developers amid growing traction for Chinese rivals.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "bed381ddcab6",
+  "title": "Why Salesforce Stock Fell Today",
+  "url": "https://www.fool.com/investing/2026/12/03/why-salesforce-stock-fell-today/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-03T23:25:02Z",
+  "summary": "Salesforce beat on its third-quarter earnings. It still fell.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "c20b0d21c73b",
+  "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+  "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "feed": "MarketWatch · Top Stories",
+  "published": "2026-12-03T23:23:00Z",
+  "summary": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "0fbf4423589d",
+  "title": "C3.ai (AI) Stock Trades At A Premium As Shares Fell 78%",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUxEdFZYVDhrYjA3SFlseTNqQmd3NTZ1S2hmWTloZl9wcEp1UFR6c25jWGxNUzFEdHdsVDlHa3Q5QkZKaEpHQTVEVVJKQXltb0JBaGlxMUdYLXBvTnI1eGxJM0FKRV9WaklpZk9DOG0wWXc0RF9RcEE5RjkyRzAwQjk0QXhMWmllNEhZajdQcw?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-03T23:16:01Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "1d831ea3cf1f",
+  "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+  "url": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-03T23:12:17Z",
+  "summary": "A man who once lectured lawmakers about export controls was reduced to begging for just a few more words.",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "44d801c9a735",
+  "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony — NVDA, COIN, AI, TSLA In Focus",
+  "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-03T23:08:27Z",
+  "summary": "Nvidia CEO Jensen Huang acknowledged on Thursday that computers containing the company’s chips are being smuggled.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
   "id": "91357d3317b1",
   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
@@ -11,6 +91,33 @@
    "AI & Tech",
    "Politics & Policy",
    "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "7f1bcb5ad773",
+  "title": "Stock Market Today, Dec. 3: Rigetti Computing Jumps as AI Security Warnings Boost Quantum Encryption Interest",
+  "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-rigetti-computing-jumps-as-ai-security-warnings-boost-quantum-encryption-interest/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-03T22:58:52Z",
+  "summary": "On Dec. 3, 2026, traders piled into Rigetti as heavy call-option buying late in the session fueled the rally.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "55336f79a155",
+  "title": "What Huang said. What senators asked: Visualization",
+  "url": "https://www.cnbc.com/2026/12/03/what-huang-said-what-senators-asked-visualization.html",
+  "source": "CNBC",
+  "feed": "CNBC · Technology",
+  "published": "2026-12-03T22:54:10Z",
+  "summary": "The statements, accusations and denials that kept coming back at Jensen Huang’s Senate Banking Committee hearing on Dec. 3.",
+  "categories": [
+   "Politics & Policy"
   ],
   "good_news": false
  },
@@ -65,6 +172,19 @@
   "summary": "Trump said the pair discussed the economy and the labor market.",
   "categories": [
    "Economy & Fed",
+   "Politics & Policy"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "07d18d4ee20a",
+  "title": "Jensen Huang Testimony Analysis",
+  "url": "https://www.cnbc.com/jensen-huang-testimony-analysis/",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-03T22:37:36Z",
+  "summary": "an analysis of Jensen Huang's testimony at of the Senate Banking Committee hearing.",
+  "categories": [
    "Politics & Policy"
   ],
   "good_news": false
@@ -847,6 +967,20 @@
   "summary": "Bloom Energy shares have surged more than 60% amid a Bloomberg report of a potential SpaceX project and growing demand for AI data center power.",
   "categories": [
    "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "cab61ce7c6d8",
+  "title": "International oil prices experience a phased correction as supply-demand dynamics, geopolitical factors, and trading sentiment intertwine.",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXFRS0F4WjI2MjJjWDVMUmcySE5DT2VDZHkzSG1kc05EcmYtaVI5eks5TURwbk1UUDZvVGl6VkFmT2p4Ymk1YXdzWG1ZZmxWWDZoTzhSTnFpUE10aGQ5M1RPVExrYkYtcmJ0X3N3UDRvT0xCcEZQbUMyRUgtR1Z5NzZtLUcwU1VQamxQZmlYU2VJYjV1WWdHSTZVNlZGaEQ5eTRoR3ptTUotZDVBWk9ZSVA2RjdTa00?oc=5",
+  "source": "Moomoo",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-03T17:58:44Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics",
+   "Markets & Earnings"
   ],
   "good_news": false
  },
