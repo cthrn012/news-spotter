@@ -415,6 +415,20 @@
   "good_news": false
  },
  {
+  "id": "bc516ee01195",
+  "title": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
+  "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-10T21:03:54Z",
+  "summary": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
   "id": "062f3bcb8534",
   "title": "Michigan auto industry under pressure from China, Southern states",
   "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
@@ -552,6 +566,19 @@
   "good_news": false
  },
  {
+  "id": "97d273cc146f",
+  "title": "Construction jobs shielded as visa rules tightened further",
+  "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC",
+  "feed": "BBC · Business",
+  "published": "2026-12-10T19:49:11Z",
+  "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
+  "categories": [
+   "Social & Consumer"
+  ],
+  "good_news": false
+ },
+ {
   "id": "cb79068a5073",
   "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
   "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
@@ -588,6 +615,20 @@
   "summary": "",
   "categories": [
    "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "6dddcaddf2f9",
+  "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+  "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-10T19:35:59Z",
+  "summary": "Cyberattacks have disrupted state unemployment sites. Here’s how to file a claim, protect your benefits and keep your data safe during the outage, experts say.",
+  "categories": [
+   "Economy & Fed",
+   "Social & Consumer"
   ],
   "good_news": false
  },
@@ -681,6 +722,19 @@
   "summary": "",
   "categories": [
    "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "2873aae4a236",
+  "title": "CBN sets 2027 priorities for inflation, FX stability, bank lending",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOE9pcTZDN1cwdnJ2TmdSUjByNllFeFRRa2pNLTZlWllpMHlVZVYyQ0NYaDVCYTE3NnExeGRMUnJ3cGE2cDBmQ21KWmxmX1VhZ1hoWW1MTi1qVXF5eExtOXkyVHNOMkk4dGY0LWstZVljdkZpekFNYnVqYkhBS1h0UEVUVjdpcWc5R0ltOXZsM3BqTjBfc0RNdmVGaGpqbndW0gGgAUFVX3lxTE44T2lxNkM3VzB2cnZOZ1JSMHI2WUV4VFFrak0tNmVaWWkweVVlVjJDQ1hoNUJhMTc2cTF4ZExScndwYTZwMGZDbUpabGZfVWFnWGhZbUxOLWpVcXl4TG05eTJUc04ySTh0ZjQtay1lWWN2Rml6QU1idWpiSEFLWHRQRVRWN2lxZzlHSW05dmwzcGpOMF9zRE12ZUZoampud1Y?oc=5",
+  "source": "The Nation Newspaper",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-10T18:29:33Z",
+  "summary": "",
+  "categories": [
+   "Economy & Fed"
   ],
   "good_news": false
  },
@@ -2096,6 +2150,20 @@
    "Markets & Earnings"
   ],
   "good_news": true
+ },
+ {
+  "id": "5124a94b79c5",
+  "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+  "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+  "source": "CNBC",
+  "feed": "CNBC · World News",
+  "published": "2026-12-10T06:34:35Z",
+  "summary": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
  },
  {
   "id": "e3468da63354",
