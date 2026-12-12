@@ -1,5 +1,771 @@
 [
  {
+  "id": "dcaf9c0ce228",
+  "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+  "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-12T13:01:01Z",
+  "summary": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
+  "categories": [
+   "Economy & Fed",
+   "Politics & Policy",
+   "Social & Consumer"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "fb42fd433a0c",
+  "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+  "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-12T13:00:01Z",
+  "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "8b02d85ba2f9",
+  "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
+  "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-12T13:00:01Z",
+  "summary": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "10d7963857eb",
+  "title": "The stock market is losing its most important asset. Investors should be worried.",
+  "url": "https://finance.yahoo.com/markets/article/the-stock-market-is-losing-its-most-important-asset-investors-should-be-worried-130000824.html?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T13:00:00Z",
+  "summary": "Confidence is an important ingredient in the investing equation.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "fe6425ecd8ef",
+  "title": "Smart Investor: Can Housing Rebound, Large-Cap Growth’s Stumbles, and 2027’s Stock Outlook",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT2VmYnRsaGpQWDc2a1VYRkJMZHNvakRMYm15VWRRSm9hajdtMnljamZxTG5OMWhja0xtVEtnQWlVaFd1RnZvOXptem55YWRTSUI3ck0xdU13eHNBbHpwYjFOWTIxVmxNbk50TUtQWURQUk5OVTJCOS1EQmNRSVdnSmF4YU9jV2NhQ3p2UUs1NlBTbmVEb1VGcEJPdHNESWp5S01yY1RjdldjNG1MN0RocnlPR2pXMXQy?oc=5",
+  "source": "Morningstar",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-12T13:00:00Z",
+  "summary": "",
+  "categories": [
+   "Economy & Fed"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "e9348d580c9a",
+  "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize",
+  "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeFoxaTZZM05fVThzbURJNzlWZmJma0NuOFFFeDBwUmdYc2h4SGNRNnlMb1lURWo1TThqVWZTWDVqWnVub2F4dzFmNGlmS1NxcnRva3lrZFM3ZU42cGFqN090VUZ0SmpvYnZVUlZ2SG9wNUJ5U1MxcGZHdEhMXzMybl81Mk5mY1YtVmRkQ1JCbzdZLVEyWUlqQUJOQTBnX3BObi1pN2E4eGcwZzBUbFBWQzlnektReTA0YWh1S2xKeElpMEE5eUt6b2xpLVhPSnNYUjRaZTRnMFFKODFPMGFMMENPS0ViLVkzVDhXNzl3cTF6RXFoZTg0eVl0VHBNdDhIUmdRRzdJUWM2Nm8?oc=5",
+  "source": "huntingdondailynews.com",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T13:00:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Geopolitics",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "a9198956480c",
+  "title": "Why AMD Could Be a Top AI Stock for 2027",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQkJnQmo2MHB0QzZSLVdHOEwxT2hMa3VsQUpKQmFINHE5U1pLNWtTZDZZRTJVdzVOR1BNR1pNMVFtNG5tQmZFWjlHYjRQTFVKdmpZTFE4M2dsQXNMZlBfcmpUZ0g5ZHliZ3ZCN3NKV3hadDhpNWZnVlZiN3Brek9XU0t5T1luQlJCcmZUUg?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T12:52:02Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "950bc3a2d792",
+  "title": "Markets likely to remain range-bound amid global cues, crude oil weakness; Nifty faces key resistance at 26,150",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUGJUT180TW5rdEdpeVhSakZnMW1oOUwtVzNLNU1RR28taVAxbWU4Y0JSUFZhbEpuOE4xS21HM2RVaGpSRDJtRjEyNi04NUVUdjNYRnF5UzVZRm9OSTJ0cTFnM2lYZXJVazAtQVNMR3UwNi1WSkF2YmpOcU14eTllYWJVVDBuM254QllVVm1IVVJ2LVE4S2ZncjQyWlBGZi0zdFl5RXlLWnFlV3VFN3pCRWkxc0MxU0h1amdvVFhZbW9oU1lBbkdST3ZHcGMtaGZqWlpIZFREa2hjcXlFMjZzMU1pZWNscG5rVjItOVRpRXllZw?oc=5",
+  "source": "ANI News",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-12T12:49:00Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "caeaeaed601b",
+  "title": "China summons GM, other U.S. automakers over connected-vehicle security bill",
+  "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-12T12:46:42Z",
+  "summary": "The House approved a bill Wednesday restricting Chinese connected vehicles. China urged the U.S. to stop using national security concerns to curb trade.",
+  "categories": [
+   "Politics & Policy",
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "478a49010b19",
+  "title": "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXRUQjJYRm1ObUNYWXVGQnJaQWFMbUhBQThPZWRHaWFkM013NUVBSEhIR05ZSC13aFVCaTc5SkY4dThzNHMwTVppbWNHd3I5bFlRUUk4MGZiU2tpSC1aeTFkbWY4OUNCUlI3RFF1NU95cjhwTEJGdy1IT0EyZUJ5ZEVsN3M4RTFPR3phSHZLeC1xVXZYSm9BQ3JFQk1oN19taUtNWVR0Nld1YkVhcjZsR05YZXUyRjIyLVVHUHpSWlAzb3Bf?oc=5",
+  "source": "ChiniMandi",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-12T12:46:39Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Economy & Fed",
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "6eea6e26aba1",
+  "title": "If the Stock Market’s Correction Turns Into a Crash, History Says This Sector Is the Place to Be",
+  "url": "https://www.fool.com/investing/2026/12/12/if-the-stock-markets-correction-turns-into-a-crash-history-says-this-sector-is-the-place-to-be/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T12:38:02Z",
+  "summary": "Investing in healthcare stocks can give your portfolio some much-needed stability in turbulent times in the market.",
+  "categories": [
+   "Social & Consumer",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "884cffb750a6",
+  "title": "A New S&P 500 ETF Targets High-Single-Digit Payouts—But Caps the Upside",
+  "url": "https://www.marketbeat.com/articles/a-new-s-and-p-500-etf-targets-high-single-digit-payouts-but-caps-the-upside/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T12:35:00Z",
+  "summary": "The new Roundhill S&P 500 Defensive Income ETF (DINK) uses weekly put options and Treasury holdings to target monthly income and NAV stability, though it caps upside and carries leverage risk.",
+  "categories": [
+   "Economy & Fed",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "ac4f23e25fdc",
+  "title": "Worried About a Stock Market Crash in 2027? Here’s the One Thing Warren Buffett Wants Investors to Remember.",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOci1rQUpKT1VlR1N5VTFhaHFvNl9wTVdpS1dwa0NyODhFMGFDdDBaMDlLRmIzYzRSZndiSTF4dm95YkJtWVZHclMxTTNBSWNueFZIVFh5YjFzSzh1VnFJUTM4MlFtNzkzRGx3anVKakR1UGxubUh2Zk9rQTR2OGE3bnVXVDZVZGRVWERXM1drUmJuT1RLRHJpaHVRVy11WXBlejF3S3FiOEFDa05QdlV4X1NBa0tCaGs?oc=5",
+  "source": "Nasdaq",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-12T12:31:00Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "199dfca5c5ed",
+  "title": "The 2 biggest threats to the stock market in 2027: Strategist",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjBtYTgtZUJQVkEteUIxRDg4UlNZYXlxTnFScUdDTXFjR0x5U3phQ2RVdjRPN0tuM0NyTDJSTWRrWDdVVHJmWk9xVXhDZlBqdVlBUl8xU3h3c2hLOXgxcWs5aVpiandkQ0N5cUZGc0JJd2ZNVXZYZ0o1RHhKdlNuUS1uU3l6dnpUeXJkTHJaZmljdTRTeXJ5S1lYRFNmOEgxS1RZOFJHLTJBTDQ4VndHQnBCNUx3cHhu?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-12T12:30:21Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "61c9c82b991a",
+  "title": "Congress avoided a government shutdown — but get ready for more budget battles next year",
+  "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "feed": "MarketWatch · Top Stories",
+  "published": "2026-12-12T12:30:00Z",
+  "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+  "categories": [
+   "Politics & Policy"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "9e1d46ce44ec",
+  "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+  "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T12:28:22Z",
+  "summary": "The stock market bounced but remains damaged. Anthropic, Meta lead stocks in buy areas. Oracle, Micron earnings loom.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "96c110726502",
+  "title": "Broadcom Is Up 11% in a Week. Is Its 100% Growth Guide Really That Good?",
+  "url": "https://www.tikr.com/blog/broadcom-is-up-11-in-a-week-is-its-100-growth-guide-really-that-good?ref=yahoofinance&tlnk=yf-261212-w3r425hw&.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T12:21:21Z",
+  "summary": "Key TakeawaysBroadcom rose 11% in a week as the market fell, after guiding to 100% revenue growth this quarter. The guide is as strong as it looks: analysts expect EPS to more than double by fiscal 2028, yet the stock trades well below its average multiple.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "1da14fe2fe60",
+  "title": "Nearly Half of the S&P 500 Rides on Just 20 Stocks. Here's What That Means for Your Portfolio.",
+  "url": "https://www.fool.com/investing/2026/12/12/nearly-half-of-the-s-and-p-500-rides-on-just-20-stocks-here-s-what-that-means-for-your-portfolio/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T12:10:02Z",
+  "summary": "An S&P 500 fund holds about 500 companies, but it doesn't hold them equally. A quick check shows how concentrated your money is.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "4e1d9ef95bc1",
+  "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+  "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-12T12:06:27Z",
+  "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
+  "categories": [
+   "Politics & Policy"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "98c734ccedbb",
+  "title": "Crude Oil Jan 27 (CL=F) Stock Price, News, Quote & History",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vb0xIM2NQRFk0TmhHMF9LYWZjb2ZDWFpMSE56RzRaMW5nVUhEZFJvMjVLdWExU25wQ1E5V0NpY2FwS2JkaTktb1hhUHJKVV9uVjBQSA?oc=5",
+  "source": "Yahoo! Finance Canada",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-12T11:50:48Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "0601f380e35b",
+  "title": "Stock market week ahead: Micron and Oracle lead 8 reports",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdFZ6STFkSnVKMmdvVGRuVTllZHh0UE5jMnVTUGE4MWhwT1lIUS1iUzloTzNJUU1yZ2dDUUR0MThJMXlhRHVwNmRGNEl1NE5hLUVyRG0ya1U5VjNKam1UNlhOWFhYcUtfVGcwQzRiaUVnR2h1RUFFaTRtVlJtQWdLeUJjNDhJWjVZU1otZQ?oc=5",
+  "source": "Opening Bell Daily",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-12T11:47:37Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "ea1fcc84ccef",
+  "title": "History Says 2027 Could Be a Bumpy Ride for Stocks. Here Are 3 Moves I'd Make Before January.",
+  "url": "https://www.fool.com/investing/2026/12/12/history-says-2027-could-be-a-bumpy-ride-for-stocks-here-are-3-moves-i-d-make-before-january/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T11:43:01Z",
+  "summary": "You can prepare your portfolio without fleeing to cash.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "35c88f74a934",
+  "title": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027",
+  "url": "https://www.fool.com/investing/2026/12/12/2-vanguard-index-funds-to-buy-now-to-beat-the-sp-500-in-2027/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T11:38:01Z",
+  "summary": "These corners of the market look undervalued amid the current sell-off.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "1fb4d6c2a7b3",
+  "title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia)",
+  "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPX3dFaERyeWxxSWNMZDZLYTdlQzNKdTlUOHgzcWgza3EwODZMNjdVZDdLcHlOQzYtZUNKWXFuVXhwQ1RIVWpRdTlZa1doZVZsbXQ3Vmw3OENMX1ZSZDNXemI4N204eDV6MEdLN3BwNkMxckpZT3hMeGcybzNjZ0FJYXh4VEtKYUZ1TUJFZnpSaFEwRTFWaXZmRHNJZW9qWF9JRXd3dUJ2Z3RPUUhMWmdOTjROQU52OC1taHRCXzNJdmItdWNPRXVBTG9lUmxqdWhCUUs2NzRqWGVZU2hPNjlhOVh2ZUNUZUIyeDl1MXB4d1dXMTU4dXBGYWRfUkZvbVhIdUlxemFVM21qVXJzOEE?oc=5",
+  "source": "The Motley Fool",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T11:36:02Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "7816982e772d",
+  "title": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/european-stocks-risk-lagging-u-113403934.html?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T11:34:03Z",
+  "summary": "Investing.com -- BlackRock, State Street Investment Management and Pictet Asset Management expect a recovery in artificial intelligence investments to favor U.S. and emerging market equities over European stocks in 2027.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "141ed2e5e10c",
+  "title": "Stock Market Live, Quotes, Business & Finance News",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lNjdSWmh5bnN1WTZWWEE3S2VwRjEwQVM0bGR2Nk9Wb3BuYVplVldmV0tZRlN4N3NEV3VjNGR2T3RjVDUwTm1nRk1yYU9NdDYtX29NMC03T0lLTXFORWR0VGFycHQ?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-12T11:29:41Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "19a86efe885c",
+  "title": "3 High-Yield 'Dogs of the S&P 500' Paying Over 5% Entering 2027: Which Dividends Are Actually Safe?",
+  "url": "https://www.fool.com/investing/2026/12/12/3-high-yield-dogs-of-the-s-and-p-500-paying-over-5-entering-2027-which-dividends-are-actually-safe/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T11:26:02Z",
+  "summary": "Are these monster yields sustainable?",
+  "categories": [
+   "Economy & Fed",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "d365059f3940",
+  "title": "Should You Buy Mastercard Stock With $10,000 in December?",
+  "url": "https://www.fool.com/investing/2026/12/12/should-you-buy-mastercard-stock-with-usd10-000-in-december/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T11:18:01Z",
+  "summary": "Wall Street feared AI and stablecoins would bypass card networks, but this payments giant appears to be building those rails.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "8ec07b913185",
+  "title": "Silicom And 2 Other AI Infrastructure Stocks To Watch",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeVpYNUEzeTlUUVc3MVNMMjAyb2RPbnkweHFzcFhuNl96cmxGTmg3RmQ0WjJLQkpjeFhLa08zQUQ1cUJuR1RwSWJuZjB5Tl9MZDRjdFk5a1Zscy1JX0NZUm9vYVUtWENmRUhQNUUtVDhBamhDc1U4cXBnaVQ1Ull3Z3R5ZkJNZVNYVEt5TWdGS043M0tWTGV4aTl1aWktQQ?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T11:10:27Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "04fb7130e45d",
+  "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+  "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-12T11:05:01Z",
+  "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+  "categories": [
+   "Politics & Policy"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "279366965a1e",
+  "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYUt0Ykxmeks1Z2MyX2RRU1hLMmhxTW9JeWZyN1R5SnhrTXBsNWhzVWQ2XzBiQ0FtOFhxcXN6TVJnZDFPWVlFZExkSFFCcWFYZ1pha1l0UXJ5RVVJRmVoQlRWcFlZVk9yNGs4ZWs4UUlnalFIaGJRRUs3RGVnem5qRlIxelg?oc=5",
+  "source": "Nasdaq",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T11:05:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "c9843b995f92",
+  "title": "Oil prices: Brent and WTI outlook amid global surpluses",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wenNxTFdvX1hWcmNxMDQ0SzloekxNQTc5ZDRkVnJ2cGRaM3VCdXduZzRLOXhmdnc1NjY4U0RMUU42YjRDYUpaVHNTUjRzUjJacWNIbGxoNG91YkJMSjdGUFZuZDhRTU1Ka25kbU00TF9qZDdXa0JfVEhMR3ZCUQ?oc=5",
+  "source": "UkrMedia News",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-12T11:02:50Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "1139c9884d88",
+  "title": "These 3 Funds (VDC, VB, and VYM) Could Be the Antidote to Another AI Stock Sell-off. Should You Invest?",
+  "url": "https://www.fool.com/investing/2026/12/12/these-3-funds-vdc-vb-and-vym-could-be-the-antidote-to-another-ai-stock-sell-off-should-you-invest/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T10:56:02Z",
+  "summary": "If you want to put money into different parts of the economy away from the AI industry, consumer staples, small caps, and high-yield dividend value stocks could fit the bill.",
+  "categories": [
+   "AI & Tech",
+   "Economy & Fed",
+   "Politics & Policy",
+   "Social & Consumer",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "43377eaa07e5",
+  "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVJUSE9rVWhfcGY5Ny1HMUNCYmZoNkhycVFlSHk2bDBEWFlqU0gzaUVoSmQ4dEpMbktwc203NF92bjNVUlY1cElZalRzeWpxczNnM0hRSHhFZDAwUWhTaDFOcVhCMFBJdjJnYmtMNkdyTm9taVVEcnA3ekN6dVJSQlRhcmpsbHV2dGtpZ244QnFhVDA4ZGQtSjFwdDI3cTBLQVE?oc=5",
+  "source": "WSJ",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T10:55:42Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Economy & Fed",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "74695456d42b",
+  "title": "History Says These Are the Smartest ETFs to Own When the Next Bear Market Arrives",
+  "url": "https://www.fool.com/investing/2026/12/12/history-says-these-are-the-smartest-etfs-to-own-when-the-next-bear-market-arrives/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T10:45:02Z",
+  "summary": "A bear market will come eventually. These three ETFs can help you be ready when it does.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "20712f0c60c6",
+  "title": "Is Anthropic a Millionaire-Maker Stock?",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10RE1BbFVJMEQ1QVFQY1RaalpCLW5qaVJuM2hrVkFxVzJJT2hjZXVEZE1CdXB5ZGdGQ1h3ZlFVVVhTbXpLVDdCUmtLNEU5eGJZaV9Dd2VZZDZSVm9uOElQVnVIX0tFVjgxY2dNTXFON3doUms?oc=5",
+  "source": "Nasdaq",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T10:20:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "6019509554de",
+  "title": "There’s No Derailing the AI Revolution - Here’s Why",
+  "url": "https://finance.yahoo.com/technology/ai/articles/no-derailing-ai-revolution-why-101440486.html?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T10:14:40Z",
+  "summary": "The stock market sold off hard in November amid fears that the Blue Wave in Congress would halt the AI and data center revolution.Following the midterm elections, the scandal at NVIDIA Corporation (NVDA), the death of Berkshire Hathaway’s Warren Buffett, and concerns about the…",
+  "categories": [
+   "AI & Tech",
+   "Politics & Policy",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "b36f63bd5dbb",
+  "title": "Around 700 injured, others killed in Serbian defense facility blast",
+  "url": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-12T10:08:16Z",
+  "summary": "The blast sent a ball of flame and a mushroom cloud high into the night sky, images on social media showed.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "4de51fe17542",
+  "title": "The Electrical Grid That Couldn’t Stay Current",
+  "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-12T10:01:52Z",
+  "summary": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "39456f75d531",
+  "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+  "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-12T10:01:37Z",
+  "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+  "categories": [
+   "AI & Tech",
+   "Politics & Policy",
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "77857bf98a31",
+  "title": "Iran War Could Usher in a New Energy World Order",
+  "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-12T10:01:04Z",
+  "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "f1291f084593",
+  "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+  "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-12T10:00:09Z",
+  "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "e4775d73d2e1",
+  "title": "Cathie Wood Goes Bargain Hunting: 3 AI Stocks She’s Buying Before the New Year.",
+  "url": "https://www.fool.com/investing/2026/12/12/cathie-wood-goes-bargain-hunting-3-ai-stocks-she-s-buying-before-the-new-year/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T09:30:02Z",
+  "summary": "Wood is scooping up AI stocks while they’re down.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "f7a496fdfbe8",
+  "title": "Oil Prices Plunge More Than 5% As Supply Glut Fears And Geopolitical Developments Weigh On Markets",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQkpSc25mbFNaSHZ1eWZhb1FzdlR5dXI4cVB1Zm5FWFltUEREaFJON19IRV80MGtrTnJrUHM2X29vZmZQYUJjN2I1aGsxemJoYTlIRU5QN1pnd0N2UVBQSEZMTnZ5amZfaHZXSzJpblNWVURBODdtQkwzcW1WUnVDRXpkaVhIem0zd3hrN0loSUoyUURaRzQ3N1ItOGNjcXZ4SW5ObUdhdmZxalR2bklFX3BrNzZ3dF9FeGtF?oc=5",
+  "source": "Arise News",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-12T09:13:50Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "06d21b30a9e4",
+  "title": "History Says President Donald Trump's Economy and the AI-Driven Stock Market Are in for a Rude Awakening in 2027",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcG5QWVp5YjdKT3JhTFdGcW9PakxmZjZRVUxKQ2hIcndDdTdHaW80VWxXOC1laDNYeEtiQ3g4ZFlLS3lVUXlzMEt6R2t1a0ZGUFFoM1Z1Uk9LOFB2WXJLU2FmRDJlZk52SkZGcWExNXNzT1FwWktFcDh1aHQzbGI2QlhQSXloYnkyNEpFZEtNclhNeDFRRVNneGo5QmQxS2g4OVN2NG5HSVIycGVERnBsN0M4bWxFNHNrZ2RGTnNYN3JqNWxCY0o5bjJDSmJ2dw?oc=5",
+  "source": "The Motley Fool",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-12T09:04:02Z",
+  "summary": "",
+  "categories": [
+   "Economy & Fed",
+   "Politics & Policy",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "dc70ef0f43be",
+  "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+  "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-12T09:02:33Z",
+  "summary": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
+  "categories": [
+   "Politics & Policy"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "937399f14e85",
+  "title": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
+  "url": "https://www.fool.com/investing/2026/12/12/intel-stock-has-moved-7-or-more-in-a-day-40-times-in-2026-here-s-how-big-a-position-i-think-makes-sense/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-12T09:01:02Z",
+  "summary": "On its worst day this year, the chip stock opened 26% lower and kept falling.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "5c965c4a12f3",
+  "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd04tRXBsZDY1RG01Y1ZkV2N2UVZ0UktBN1NMbjMtU2g0T1JnSTBOUUZvcXFkS2RxcFhPLWRSVHd2MXZWbnlPWlZXUWdsOWdfdEJkRDdCdUxGM011OF9HQ2FyNWxTajNZWjlxLTlleExLSG11c2tPN01wLUVDc0xNYVlXcXlSRzhDM1R2NzFIR3ZOcTJ6QWhzMUgwMzg2N3IzX3ktR0lDcEoxbG5mZWZZ?oc=5",
+  "source": "Bloomberg.com",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T09:00:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "2bcd808af973",
+  "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSWk1bzRJWU1CYktuVERWMzF6MThnMm5PYzJGOHhJYnR1bVVUb2lqcU5td2JkYm84dUNlUng2YUNnQjVWVTdlZmxMeDAybm9nMWRJTG9KTlY4elFuTEttVm5QMmN6T3dDdHdqUmpjdGcydFRmN3ZqOWxjNFh6S3ZDN2t0dTdNMk9YenctN2ZTNkRTZ0tsVVE?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T08:36:09Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "e5722e99b7e6",
+  "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwandRTVBDSDdLSnk2QTlHcVphaWdpWUtuVTNJbVZQMUpyOG5HMWNkWEJfN2o3dmY0ejhWUHRhX2ZoQW1HWDJ0UlVpRGMtMk8zaFpPZnhoN1ZMLUNKdHJoX2hGNFVoUzFPTzJhbURmdw?oc=5",
+  "source": "The Morning Call",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T08:16:04Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Geopolitics",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "50cfdb216071",
+  "title": "COSOL And 2 Other Australian Undervalued Tech Stocks To Own",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRHNibjBibThMS3JqblpsZF9EaGlHUGhtWl9UNW9vNHVRWWZLbUhVMHl4SV9mRUJ0TzZhWHpiZDQ0SlBXTVltbk1VZ1YzTmhza1NGcXdOZUthZ1BHckZVMXF2Ny1ZcldhOWRYQTFJQTVPcmkxeUMwWWlZY1JLaU9RaHFXcFhEd3BxT0dobndrb3BKcTV2Wm5XUnpleTVyUQ?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T08:12:44Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "f7f9167553e7",
+  "title": "3 AI Software Stocks Investors Are Watching For Enterprise Spending Clues",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNiaEt0R0RZNkVwSUZ2cnVvQWNKSWt1OEljN3ppcWw2cWNMc1duVW5hXy1VYWVqRVdkTHRkNktwNm9UZWJRRHNIQzJRNWZvVWI5ajhIa1ZIR0lqUEFYVE1saFpwWDI1NDFreWl2UkFtZTYwUWxHYWl5YWpRTjhIZXE0bDBSOGU2b2NYQXd1ZDl2b1I3X3hIRGZB?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T08:10:55Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "9e627c14782d",
+  "title": "Gold price forecast 2027: How stronger dollar, US Fed rates, geopolitical risks and inflation could shape your returns",
+  "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcVRIQ3c0Z3pabXVuVEtTLW10cHR2Q1dvV045Um9sZDREUVNXWHRUMFNLRDVodlVISFRBb0lROTY3bDN3ZkxYaXF1OU5hcm9zbGxZYW94Z3ZzOC1tZDNhMXNsLTdCajBidmRpVFh1eXZQVWJvX3ktMjlRWms2ZHlEWV84bnpzSWdrQjNnM2tFTHRXcUZJSjR0RldoaHkya190SnVxX1FOaVRSMWJJeWRWTDRBdWJXdkxYT2Y2T3ZHQUVOZXhnUzg2SjV1aDhPeUt2X2xscjdwUktRUlRBRlFUQkEwdlhkdzAyYTl4a1Zjb0JGeEdaY1p3dWl1SDA3ZTNjT3poWEprdVdlQmU5eEFNSdIBlgJBVV95cUxPZEgzOENpUGM3enUxVnIyaFBTbE9Yck5DYXRMdU1KN2t3d2lHRFhRUDdJdGVFV2hCSFBLTnN4OThLUzhrZ0JLU2NLTWpqTzFoWlRHYnZpakV2Mjl1WjhDMmhkMkJERnRyTEs2UUw0YW95STRpRWVjY2xwc25NQk1pVG43TElmX2dVRG5xUzBiamsyTTBocnJieHl3TnJQV0JuRExBZFZUMERTYm1qZHlEZVM0dkpsakh4dkc5UW5nUnpMWXNuTGpVbEdoWlBDaGpFTkpsM0wxZHNhNm1mZlcwZzhGLW9lUl90dkY2VXlPVWFkaHFFM3VDeWJaZlpGbHJXQXBFUDlmRlNnb2VTRm96QjNrS1phdw?oc=5",
+  "source": "Livemint",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-12T08:01:51Z",
+  "summary": "",
+  "categories": [
+   "Economy & Fed",
+   "Geopolitics",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "9a0cbec9d17a",
+  "title": "AI stocks hit by a \"perfect storm\"! Wall Street tech titans stand firm: demand is far from gone, and the four cloud giants will \"dominate\" the AI landscape in 2027.",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYjFWNGdvUmxKU2tDVXFuN09qdFFKZTB4bzJfcEFlMGlsMnJiRlhZeEJFb1kxWGZtZDhJQzdMQ1JBbm5mbll2VXNoM2Z3VTNEbzJGN0tlOVJMTWxUTFlheVlyQVlGN2wwaVFnNFpia1RwUkJLLTQweDBTSkw5b0x4aUxfc0g1d3JmTHE0WjRodVhZeERpTlppNQ?oc=5",
+  "source": "Moomoo",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T07:01:36Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "6d3ab7ecd0d9",
+  "title": "Retail investors heavily exposed to AI stocks, research shows",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDRiVHdaZ3ctbTlhcFIyZ1A5SVNXUXkta08yZW5ieVJlb2VTYVBZYzduMUlJb3NtMXU3cG1zbnc1VHVYV3lyNjBUUTh5SzlKM3BNTHE1RnBqa0p1ZmEyeWZEMlRNYzlueFJITktKWUcwSlc2Rkw2cTJHMUlfLThWQ0VEYkZwMXFsUEltenpsaw?oc=5",
+  "source": "Ticker News",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T06:37:25Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "10632b2de19b",
+  "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+  "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-12T06:00:01Z",
+  "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+  "categories": [
+   "AI & Tech",
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
   "id": "b7fde2cb902b",
   "title": "Stephanie Link names 3 must own non-AI stocks for 2027",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNei1XT2drbVBic0hHMXhRSDNTNEVzZnVyd213cW1RaUE2YmozQUQzV2pLQlRYZllWNXdER2tHdmg4bEtLX05fY1lpYkQwdl9rYWlLSzdvby1lRlZtNDBYN0dVRUR5d0lXNUxOdkNMTE56V2hvc3JhWGg0MG5ieGVCNGhZcUhLWFdJOFJoRlBzUzRHMXFPUDgybA?oc=5",
@@ -9,6 +775,19 @@
   "summary": "",
   "categories": [
    "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "d937f2206457",
+  "title": "Why global price shocks matter more for Azerbaijan than interest rate decisions",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KRVphLTNyd29KYU5ZNFlCcmE5dXlCNTNJb2FBUE05SkR2YnFUSnl2dm1JZHkzUHNwRkJyY1ZzRnBjaWVITERBZkpnTEJLNGpCa1Q1SFpLWQ?oc=5",
+  "source": "AzerNews",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-12T04:30:00Z",
+  "summary": "",
+  "categories": [
+   "Economy & Fed"
   ],
   "good_news": false
  },
@@ -35,6 +814,21 @@
   "summary": "",
   "categories": [
    "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "470b787c0aba",
+  "title": "Stocks hold steadier as oil prices ease and AI stocks stop selling off, at least for now",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX3FaMGZSVTI0U0Rmc0liNnhqaVJDRXRHOEFtakZNQ24tN0h2RDJYY3I4eHpzZUtUVnd5LXp3YXRjZmtCRFl2RC1GM3Z4OVR6aF81M1ZaRE1pRGJGVmRYNFZKM0lHLXZHZWhCWm45bUxpdXhVSTJyXzh4ZVRWWGhpejBUeVM3LXhkd0hFSXJ6OGtqa2tHVWc4RDgwQ0tacm4zQ2Y2UVVGc0w0aWxzNDJtUGdkRm5oODB4cHUyb0Z0TzNiZWYzaWJ6RzA2WkdkbDJRZ3c?oc=5",
+  "source": "Anchorage Daily News",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-12T03:15:59Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Geopolitics",
+   "Markets & Earnings"
   ],
   "good_news": false
  },
