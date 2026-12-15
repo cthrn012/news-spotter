@@ -1,5 +1,1226 @@
 [
  {
+  "id": "e8af214b6519",
+  "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+  "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-14T23:51:05Z",
+  "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "59e37aca1b62",
+  "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+  "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
+  "source": "CNBC",
+  "feed": "CNBC · Technology",
+  "published": "2026-12-14T23:41:07Z",
+  "summary": "Jim Cramer used the fairy tale of Goldilocks and the Three Bears to explain why investors are becoming particular about the stocks they're willing to own.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "8175f150cc8c",
+  "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVlFZYWNDY3hnVk9EOU5CeC1XSHFGcmt6YWgwN2piUjJSTmNYVngtYkVSVXMyaUJIZE5NMVEwNGVUTjIyRUdzdEV5Tk5QcXNXZHJkWWlRbk96RTJ0YVN1YjRZTkdzallhN3hPVFN0QWFDbkdzQ3lESEZXLTJYZ1hlaDRMUmtkM3BjejhZbHFMYTZWcWdsRjl6MUxkVlBoeVczMGdWeXE1Mk1IcVpKdjZTTU91bWVha0xNaG4tdEItMXJqdzNic3dHTmMyVzA?oc=5",
+  "source": "The Motley Fool",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-14T23:41:02Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "57668ba1c321",
+  "title": "Oracle Earnings Suggest Its Massive AI Bet Is Paying Off",
+  "url": "https://finance.yahoo.com/m/30090c53-d59f-3023-89ab-99fe0f7a083f/oracle-earnings-suggest-its.html?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-14T23:33:00Z",
+  "summary": "Oracle reported solid fiscal second-quarter financial results on Monday suggesting its continuing AI spending is paying off.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "cf9da553e8d0",
+  "title": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.",
+  "url": "https://www.fool.com/investing/2026/12/14/prediction-nxp-semiconductors-will-be-one-of-the-s-and-p-500-s-best-stocks-of-2027-here-s-why-it-s-a-buy-before-the-end-of-the-year/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-14T23:30:01Z",
+  "summary": "Can NXP Semiconductors finish among the S&P 500's top 10% performers in 2027? Surging earnings, expanding margins, and a bargain forward valuation point to a long-overdue re-rating.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "f3c5c291c9ea",
+  "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+  "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-14T23:29:10Z",
+  "summary": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
+  "categories": [
+   "Politics & Policy",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "8525de382d0d",
+  "title": "Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
+  "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-iren-falls-amid-sector-wide-sell-off-and-a-usd6-billion-funding-gap/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-14T23:05:43Z",
+  "summary": "Today, Dec. 14, 2026, shares slid as investors weighed a large funding need against a revenue milestone now pushed into early 2027.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "1cd01f61ec17",
+  "title": "Dr. Komal Sri-Kumar: Fed “Pretending” Inflation is Fixed, Sees Large Correction for AI Stocks",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTnl3YWNMUG5kUFJkX0lIdjJzN0xpejlmUHdFQjY0NVBxbVJsdzZxVUdQNlA3d1ozWmhSWmgtQl9xS1FrRzcwRUJXQ3k2NURqRVBiMFNPdmpFb3VDRDc5TEZob21WekNWbXRKWTZLZEdjZUtzczM1dEFJLXgycGtqWlRaZUpKbE9HV0cyektuekxyX2hKZUpFTnpTTDJENmpMRmVBd29yN0NQLXB4NkI4ZXhoMFdhQlpfWGkwV1VXTXM?oc=5",
+  "source": "Bitcoin Magazine",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-14T23:00:12Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Economy & Fed",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "7e317b6751bf",
+  "title": "Deutsche Bank and BofA Reveal Where the US Stock Market Is Headed in 2027",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3pQbHJnazhDQ3ZXQ2pmSkZBQkpYZkRNMFlCTXN5Z3ZwT2JsNjE0MThmVmxpMnU0cVVJcS04ZmEwMGx3QVAyZDQzcUJCMzlKT0k1bVJ5Z2hoTmlFS1VkT2tKU2RZLTBIT0RENENVVXBlUXJ5V1EtdFRNVHBXYzJMWmpkd1NiYUlWTWpneG5pb1I5WWdPTm4ycTJfUjE?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T23:00:00Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "347c1b61f9c2",
+  "title": "Bitcoin security concerns rise as AI threats drive market shifts",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmg5QmlLbUV2YmFGaVpUSU9TYUpoSTRYOGJMbTlkRm5LRWNRSXRKLVg2cGFhOTlxbE9nTW5ocDlHUUkyYzdUMnNQVFFjTTdlYmZ1eFdQMXFpLThSbXVwRE9lNlNuOUlnTmV2a2ZDMXVKSzkxYUttNEIxSmpTY3NWaTk4RFBxek0zV1ctSExTdTA?oc=5",
+  "source": "Ticker News",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-14T22:44:42Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "eb4f53bb0bbb",
+  "title": "Judge dismisses criminal leak case against James Comey",
+  "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-14T22:42:01Z",
+  "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
+  "categories": [
+   "Politics & Policy"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "cbec98d2a213",
+  "title": "The stock market is pricing in an earnings collapse that may never come",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYnhsMndERlRRN293SmhLSzVsQnRCOUFqSDdJWGhwT1pOOUphbVotU195a25mb1kySVB3VWg2b0xuX2ZPRldkODBhNU1Ydlc0dERKLWtvT2YtbzlTdWlVS3l5NEhhOWFQcFhRLXpkVmh6RXFycmFRMW9wdEtXdlJBbVJsM3d3Ymw1emNzZUpxQVNDMlRDcFNZa2Fmb3dseTlrNm1walZTWVhhZU0xS0N4TW92cldlVjNkZ0VaeXFzNmFsY0JGa0s4?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T22:30:47Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "ff18b0c036bf",
+  "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+  "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-14T22:29:21Z",
+  "summary": "President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.",
+  "categories": [
+   "Politics & Policy",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "405b08c48f78",
+  "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+  "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-14T22:27:41Z",
+  "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "3dbf14586bcf",
+  "title": "SoundHound AI Stock Forecast: How Much Upside Do Analysts See After a 74% YTD Decline?",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHVVUjA5MGlMRzNvR25GQ2JBQjc1M0I3QjRjWm1hdXQ4RGtfaFF0OGNzX2ttbDUzZVVrSGd1aUZGbVdvNHphckUyOGhQTlRMdU5CaUMwY3ZJSl85bVhrTGF3a3BodE8tNWxoMlFheVJuRXU4QldyMkQzeXdzSDVraGRkakIxcmo1cUFfNE1aZ01JbkotZ3BqWE1OYzdRNE0?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-14T22:26:04Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "f254e59de4cd",
+  "title": "A stock market stumble can't slow a banner year for corporate earnings",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTl91RFRRc1FVWER3OFAzZHVxMUc0aXFhRHdZMS1IRDJtc2g1Ny1ua2d6SjRhbEYyUFJlQ1BTLVBBSHA4NkcwT3FzM24yZ1oySjI5S3h1ajl5MkRDd25nNi1hclRzRGVxRFRBY0ZKcTVhNUZfa2t1d1dFSG9VQ0hqVnR0eEkzSlpNUTljeWRSbWhiSDJxbDliUUNhS0dheW12cDJaRURDU1dWQW15?oc=5",
+  "source": "Marketplace.org",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T22:15:00Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "75f98e7ac25e",
+  "title": "Wall Street ends lower as chip, AI stocks extend losses",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTVdUT2tnb0NzTEliU0xjbzRvbzIzdGdCZnhoZ0NVZzFMM0VmNGZDc09oMWpnMDJGZXJDQ2pIcVVJak5jdUxmdW02Y0NtVmJnNlkyMU1KQ25OOTkzZnVXb3JOTmNWMDdkajVfUkEzNUhHQXhxamVrR1N0bDNBU0VWbnkxR3FJWDdRdXlZQ1Y5elFsQ3U1TE1J?oc=5",
+  "source": "China Labour Bulletin",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-14T22:14:33Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "3bbf8a58042b",
+  "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ1JvOUdaRXpqcjQ4SUtaWGFmY3N4dmpsSFFGWlJaSlp4dEhQekVtSkVPVUR6V002VkhSM0xFN0lJakR0Z2JLOEgyVHUtMXc2SDE3ZUQzcXRsTmRFbDhnRnFhc3d5bmNVY1ZZTzZVMnNrSVBaRFd6SEpIY0dIVXJMbFlXYjU5SXFrV1hHcDFnb05TMGVT?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T22:14:23Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "0c9b1e038993",
+  "title": "Powering the AI Buildout: How Energy Complements Concentrated Tech Portfolios",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVDhlend4R295cWl0WGJiZWtqbTBTa2MyUjVnWEphQ0ZmcnFvaFNXSi1la2xWdXhXbXJZdU53SnZBUnBqY2dKUmMwS3NkaGZkSnZpalhLbEIzT1d1Yml1SEdmTFpUdklYT2Q5UDUzUnU3YVlsVTdveFhLOVhEaW1PT1BJT0dacUR4MnFnMWtqREdsallpUHRfOUp3Mmlldw?oc=5",
+  "source": "ETF Database",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-14T22:12:38Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "d49d2e8ebbf7",
+  "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
+  "url": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "feed": "MarketWatch · Top Stories",
+  "published": "2026-12-14T22:12:00Z",
+  "summary": "Sen. Jeff Merkley’s proposal could extend program’s solvency another 50 years, one analysis says",
+  "categories": [
+   "Politics & Policy"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "b1ad45620704",
+  "title": "Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027?",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTHhKcFhYWVQ1N2ZNQXZmdEM1NDcwR0NWaTdsenF0enRrdmlwYTFHS1VrU0xGaGFoTnpWRUVnTU1XdXRhRDRwQkxKM3VuTlhlVHZoc1J3M2JGS0Z6YWpVQXRjQk5nNUZ5RzJGSF9raUNNYm4wazlxcmJTZVZfMjZycHE3QXZoMjhSa3I2WjFMZEt1QUFsQkwtbDNvTkRfLWxzMHZmSllIdWo0d2ppOVZN?oc=5",
+  "source": "Nasdaq",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-14T22:05:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "60a7d28ef966",
+  "title": "Cloudflare stock rises 4% on $8.6 billion AI infrastructure deal",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3h0RS1ic1JKbzRieVNvWjhjV09DUXJpb1UtODUwdUNaMzc0UlNWbDEtVEczVy14WVpmZ1NkTWtQWDE5VV9INWxwOVpJWU9LRnZXRFBzbnpDMFVGNDg2bHZxeERqa0RPMVhEclB0Rk96NWx2eXQxdXVpa0dzZU1MOWk2cVNYR0x1UTRlaVBVNG0zTS1B?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-14T22:01:35Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "e1ce91533999",
+  "title": "Stock market correction raises questions",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQWE1WHRTNDNPbjdMc1JGWE1vZ0VyT2ZMdWdEYmRRZndDZHdXSzVSQkY2Q1M0WFNCX2VacWROR1ppM08zaUFFQ0JVYlBfVW5VbUc3Zi1wRmdqSHBxMEI3LXIxNDVMRGU4eHNVdGlhNnVkQmU4RjM0NDFtMHY5UmU1NEcwWDZLSzZ2VFdHbXlJVHU?oc=5",
+  "source": "WTMJ",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T22:01:07Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "dbe9c119b267",
+  "title": "The Crude Stalemate: Why Geopolitics Can’t Lift Oil And Why Macro Won’t Crash It (SPY)",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeC1KNEFiOWlNdWpoSHZNenZ5WWNhYWQ3aG5lRUZRX1pxbEJLYmE2aFdFTDFrcTV5bkhMRXlOWTFYcUp1VzVnX1pxQVZ6cFNfLVF5QTFDMUJYZVpEbVgwd29SdDFkSWtDVXgyRm1iSjV6V2RCV0lYMldfU002NGpxaHUtbUUyUlplQ3dIczY4NlduYlVTZnVSRFR1RnpuZ3l3c0VhRXYxbk01VlpaeFVoeXFvRl9LM21JREE?oc=5",
+  "source": "Seeking Alpha",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-14T22:00:00Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "829e4e9c2949",
+  "title": "Why this stock-market correction still hasn’t hit bottom",
+  "url": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "feed": "MarketWatch · Top Stories",
+  "published": "2026-12-14T21:59:00Z",
+  "summary": "A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "7e06c340583e",
+  "title": "It Was a Rough Day for Bank, AI Stocks",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb2xFVjBrOV9TMHlaWGdBX0s5OVZkbElLSnNqNWpCUF9paWo3WXVVbG82R3BLRnVfRVcxQ2JVcmZjWnEzWG1iRm9fcnpwWEdXbDlodm5YV09YeUI2N2V6R1daR3ZTeE9SR2YwclRsOGdCSTVncGFLYjl2MXM2TnFGclhnWnh2c2Z2Nnd0R1I5MElyNnc?oc=5",
+  "source": "Newser",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-14T21:57:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "c3caed8e54d5",
+  "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+  "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "feed": "MarketWatch · Top Stories",
+  "published": "2026-12-14T21:52:00Z",
+  "summary": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "3c23143276da",
+  "title": "S&P 500 drops 1.2% after an early gain for US stocks quickly evaporates",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJfUGgwN2dWV0xCU1Fma2FPdWx4dGo3S1FKb3JtRThUZVBfUzhEbVVhR2U2dUQyYzdXM2lUZzk3RnJ0VjJnUG5hTXFCZ3R6ZGFEdWtnc0ItMXhfWFQ4c0FOS3JESTlCYWp2OWdWSnRhVVN5OWhKZ0g1bmdPNnlhX2VZUFFDR0daRmZ5bncxaTU?oc=5",
+  "source": "AP News",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T21:44:00Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "eaa6d11cf7fb",
+  "title": "Stock Market Today, Dec. 14: Oracle's AI Revenue Surges 146%, but Massive Spending Raises Questions",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcWt0MklhVm4zRm5ucG02M01URjVFNnR1cXA3RUZKZkV0OWlhb0N3bVRnaTZWUXpha2dOMEZ5bWlLWWNRYk8zME1SVDUyZjI5Xy1NVkozSThQZ3ktbHF1SWF5LWpJVHVELTFKVnF2NUFqQnJjUlAxZmlLU0hkdDVObU53SFlIZFM2enJGdUNEOFIxbGN5RnZhcEtENkt3RUU2N3lCbndrVkpZLURiMHM3RUEzUm9kSVd0dS0wUmltVFFqbW5xdkdzUU8wLW9QTGhQQTRlSnotZXl0bHV1akpmQXpCRDJVdEpCcnlv?oc=5",
+  "source": "The Motley Fool",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T21:37:50Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "bcff382cec1e",
+  "title": "US stocks finish lower as early rally fizzles amid angst over AI, Fed",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeUtQR0lNRWp6UExxb3N1dEVfdXBINWotTlJfNzZQSmRQNy1jWFhpSkxoQW40OGM3bHh3OElrYW81clpvU1loX1VXOF9sN004TXF5ZEU0NEZwSkxycm1MZlFuZ25hRTQ5UVExX0gwOThCM0RVdkVid3k4V29nWXVFVG0tQjg5NVk5UWU4TXFMTENZYVB3a1ZWandR?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-14T21:32:57Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Economy & Fed",
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "a14debab7930",
+  "title": "Why the Stock Market Fell Today: Dow Drops 494 Points, S&P 500 Slides 1.15% as Tech Sells Off",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTd5SmRKSnBEaWVhblRSV3d0a0dXUkRxQjdxUEZJM1NqSXVwZlZwUU05WVczYkY0MHBHTkVZZklZS3FTOTJwUUl3RzBoWHREa0syeDNjWWVYYmtVV09mXzVFYVk1Y3RvT2pRZmNYREY5QzlYc2p4OWEtTlhzNmltcVBLRkJWbnZYamlsdlVwYmY2NXo3N0RtbktHaXBEM0dIUGVndWZkZmR5Y0dnTUN3?oc=5",
+  "source": "Around Prague",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T21:30:51Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "0b4429521711",
+  "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+  "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "feed": "MarketWatch · Top Stories",
+  "published": "2026-12-14T21:30:00Z",
+  "summary": "New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "8baca8286f49",
+  "title": "Rigetti Computing vs. SoundHound AI: Here's the Stock I'd Buy Today",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObXB5QWVqcWtmbFRkdmR6UXd5bFoyLWNmbFZPc2JkMFRlZzd1Vy1SdExCc25qOGVramtOMk5FejI4UnA4NUFUbUJ5bjI0bWl4WEFhOTNWRDA0V0JwdzNDOXN0eHV4UjNxNFpNWkFxT0EyV1V3SktaNHhzcVVkTFlrbEpHVkd4U3hmSjV0NnFkVThqTy14YWlMd1E5U0dEVWlO?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-14T21:28:07Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "471709c39670",
+  "title": "Cash in Europe Gets a Makeover: It’s Gone to the Birds.",
+  "url": "https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-14T21:25:55Z",
+  "summary": "The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "dcaf9c0ce228",
+  "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+  "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+  "source": "CNBC",
+  "feed": "CNBC · Politics",
+  "published": "2026-12-14T21:15:33Z",
+  "summary": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
+  "categories": [
+   "Economy & Fed",
+   "Politics & Policy",
+   "Social & Consumer"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "47dd01747acd",
+  "title": "Wall Street falls with chip stocks; AI concerns linger",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjdmaWFtYWwzUkxzXzY2bHZTZGI0YW9PWlo5am80eC1yQ0taN1R6ZTJucnd1OWZZWDhwU0hHLVI2cWJ1aVlwT2lHc2R6R2pfX3BHdS1pN2NreFlsaXppMU54NzNEQ2tiWXk0bF9QR2JpTjJMSW9ka1RPTWRVenl2YjUxbFk1V000dzJ2d2EzNXpuTHNw?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-14T21:00:34Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "54f71abe29d1",
+  "title": "CNBC Points Pro: Which Bilt housing rewards option is best for me?",
+  "url": "https://www.cnbc.com/select/which-bilt-housing-rewards-option-is-best-for-me/",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-14T21:00:32Z",
+  "summary": "If you're approved for a Bilt card before January 2027, you'll have two options for earning housing rewards. Here's how to pick the right one.",
+  "categories": [
+   "Economy & Fed"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "5ff51c812e6f",
+  "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+  "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+  "source": "CNBC",
+  "feed": "CNBC · Politics",
+  "published": "2026-12-14T20:54:36Z",
+  "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
+  "categories": [
+   "Politics & Policy"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "47ead81fd40b",
+  "title": "Use the market’s fourth-quarter slide to make these smart tax moves",
+  "url": "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-14T20:36:11Z",
+  "summary": "The S&P 500 is down 8% in the fourth quarter, but the news isn't all bad for investors.",
+  "categories": [
+   "Politics & Policy",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "22f9101b54fe",
+  "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+  "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-14T20:12:53Z",
+  "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "6de4b230f172",
+  "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+  "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-14T20:12:47Z",
+  "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "c68ce4ab9758",
+  "title": "US stocks hold steadier as oil prices ease and AI stocks stop selling off, at least for now",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2FTTVJzVFpkRk4yT3VCeW5oZ1E4QWpLMDBYOHBnMHd0S3FybzlPV25ocVpxZnQzMS1IbllaLXgzZWVMdnA2RXZ2Y2lNdzF2ZmVPSzRTXzRRVGc1VENHdGtYbXpTZjlRcDVZMlhVOEpOWDlnZVktUWRNbng3T1hTMk1objdkSHl2c0tLNHR30gGTAUFVX3lxTE5DemVLZFVMNGIxNTd0VEhrX0J2U0RLa2lIOWxsUE1CSDJTcG0tUEdWLXdXU3Z3MWptQjM0QkdrZkdfUV82RGlreHp6b24tdGMxaE1IUFQ3cDNaVVVHVGN0ZTJJSlZxak1ZbW9kaS1uOFExQUNGM0Zta2Ezdktxd3k1ZjVYZG1JLWtHUGNnRGRWMEo2NA?oc=5",
+  "source": "ABC News - Breaking News, Latest News and Videos",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-14T19:52:30Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Geopolitics",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "7f644324ce8f",
+  "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+  "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-14T19:47:54Z",
+  "summary": "Overlooked shares of Ingersoll Rand could provide steady returns to an otherwise volatile market",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "46f3f0678135",
+  "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+  "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-14T19:41:38Z",
+  "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "2c2f61d36129",
+  "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
+  "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-14T19:34:37Z",
+  "summary": "Options traders see big moves for Monday's earnings. Here are the trades",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "31782c7c68f2",
+  "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+  "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-14T19:18:48Z",
+  "summary": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
+  "categories": [
+   "Economy & Fed",
+   "Politics & Policy",
+   "Geopolitics",
+   "Social & Consumer"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "63665b3bb728",
+  "title": "Goldman on how to play defense in this tough market — without paying up for it",
+  "url": "https://www.cnbc.com/2026/12/14/goldman-on-playing-defense-in-a-tough-market-without-paying-up-for-it.html",
+  "source": "CNBC",
+  "feed": "CNBC · Investing",
+  "published": "2026-12-14T19:03:40Z",
+  "summary": "Analysts at the Wall Street bank see opportunities in companies with modest valuations and improving earnings prospects.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "63d9c4621e26",
+  "title": "The Stock Market Is Sending a Warning Sign for Just the 3rd Time in Nearly 30 Years. Here Is Where History Says the S&P 500 Is Headed Next.",
+  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQTUNFREZrQ25uY0cyYTNSQWdBSVctNldPY08zU051TTg2UGthNm9KVmdvS3hpLVU1dGZ3ZEJVOTJOZHBpa2Z4WFJ2MHN3Y0tRbmFaaks3MmJYTjd3Tng3THFXenJmdzVHeXQ1TUdubFVLaFVONEJmSW4zQWZLSW9fcGxELVRZLVhfRDdCWDFXX1BIQ0J6azdzemxXSUNJbjdvTXZPOWZqeW5EZVdSejFqU1dCQTc1WFdvRGxaNDV5QmRRcVlKWXZmWFg1OF9pQk1IR2YzMU1idHFGSkZXRU0xbHNDcDkxVXlrcUkxYjN4UV9aTkZpMEk0OXJsYXhSbjN6U0x1WFRWM3VVRjFIcG1qcVRR?oc=5",
+  "source": "The Motley Fool",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T19:00:02Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "bdcec04a7a83",
+  "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+  "url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
+  "source": "CNBC",
+  "feed": "CNBC · Technology",
+  "published": "2026-12-14T18:18:13Z",
+  "summary": "For years, leaders anticipated that powerful quantum computers would eventually threaten the mathematics underpinning internet security — just not this soon.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "128bb47b4428",
+  "title": "Three AI Stocks And This Aircraft Parts Maker Get Bullish Analyst Vote",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcjVEUnRfNVhNZU14RWVuVUljb2pHVHctZGJRNm9wMDMtdkFXMEJGZTlIY2VkUnlSR0VqdkhxWEVLdmliS0VoMWFLbWI2QWJxZXpqelBOMFhsSXJQVHhjYm5yVEVZT0diOU9LS285WXhiWndGcWhmZXVPaThTQWRqRXRjRkZaUQ?oc=5",
+  "source": "Investor's Business Daily",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-14T18:15:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "8396cd0519a2",
+  "title": "Top 3 AI Stocks To Watch In December 2026",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOODF6bnpDRzRUUlBmcFhDV0N0SFotbWlVV2tTcHBfSFQxYlBVS0tpT3ZGSUxPN1BCbFJ5OFdrUmYzLWc1QnlscGxWNHlMeWhxX1VKOEZlTmhWT3VQYmoya1BMT2I0aXota1ZyeFliVGVXZ09oYW9sVldoOEZfVlNfalB5QVhoU1hOOGNRbm9n?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-14T18:14:57Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "550e400b78bc",
+  "title": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
+  "url": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-14T18:07:08Z",
+  "summary": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.",
+  "categories": [
+   "Politics & Policy"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "a9c5fbdd1a7e",
+  "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+  "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-14T17:38:50Z",
+  "summary": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.",
+  "categories": [
+   "Economy & Fed",
+   "Politics & Policy"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "798d952d3ba4",
+  "title": "Top tech analyst Mahaney gives his favorite picks for 2027",
+  "url": "https://www.cnbc.com/2026/12/14/mark-mahaney-2027-internet-stock-picks.html",
+  "source": "CNBC",
+  "feed": "CNBC · Investing",
+  "published": "2026-12-14T17:15:56Z",
+  "summary": "Evercore ISI’s Mark Mahaney favors Amazon, Netflix and Duolingo for 2027. Here’s what he sees driving each stock.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "83ff3af4de6e",
+  "title": "Stock Market Rally by Christmas? Why the S&P 500 Faces More Risks.",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFZFSS1CYjFyTDFKakRTeXg0LUxVTTJxd2tYY0gwUnZzcHBMSTJFbmZwUlFIRzZReHViTDlWYmI4VU84azZrc3BpaFpSTEpBRnlwQVlzc253ZTFyRk5IRlZwajBrYUJHa2RBaDdRX3dPMG1jaVJBcVJvU290cWlaUHhHQld0UzZnVGRJ?oc=5",
+  "source": "Barron's",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T17:14:00Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "fb7f612f7d69",
+  "title": "Jim Cramer says these are two stocks to buy for your kids",
+  "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+  "source": "CNBC",
+  "feed": "CNBC · Technology",
+  "published": "2026-12-14T16:57:26Z",
+  "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "0067f18f8631",
+  "title": "Two exchanges on Josh Brown’s list are mounting comebacks. Where they are going as volatility picks up",
+  "url": "https://www.cnbc.com/2026/12/14/josh-brown-best-stocks-ice-cme-group.html",
+  "source": "CNBC",
+  "feed": "CNBC · Investing",
+  "published": "2026-12-14T16:40:09Z",
+  "summary": "Josh Brown and Sean Russo break down the rebound in ICE and CME Group, what is driving their businesses and the levels Brown is watching.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "53cc14c71a3c",
+  "title": "Is a Stock Market Crash Coming in 2027? Here's What History Says.",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnkzenB2eEM4LWdrMHNDM0Y2UVdZeWlwR1ozSWQ1TTJJWFJ1TFN4TjVjelowdFlvVTVBMmxBb3FobXNaQ0prYjZDQ2lBV2lEMFZuajM1TlpvblhQTy00cnhvcUV2aXlOTERiYlJqNFJXQjh4WldDcFdxRHlsR3pVU3dDZF9LUWJwdzdnLXoxQQ?oc=5",
+  "source": "Nasdaq",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T16:35:00Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "c6f71ade9356",
+  "title": "Kenya cuts fuel prices amid improving geopolitical stability",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVjloeVN2bmM5ZndmOFpVUXFLWXRRZXBPWUw4ZUhqYi1pcGxVVlJwOGpXS2oxeHpZMHJPY0JteE5JWWlJc2k1RzJvdHljeXFXbDFkaWRaem01N21ZMlp6cFQtT1pRdVpMdVVXWm56R2JFdndCUmNGU2labEVydDQ0WUo2NWVzaThPN0hCZ3EyUmxXYUppOE1ZY3ozOFpvOFdZR2pV0gGrAUFVX3lxTE84aTFnT3IzUGVrbWZFU25UeFBya19UZzYzaHotMzlvR05ncS00TTFPaUx0dTBRUDdFNHpYR2twRDRXbDBqbVp4Tm5IS0VkRTkxbi1Rc2hQVWdCejdiN1NkUWdWWDlXeUxSZXlyZGJiU0NxYXotV1hXWVN4VW01azRCZkxBbVRwazVXa2I1eHBseG84aVNUNjZHcVdqMDR4TGlHRm41TnlDQkxwRQ?oc=5",
+  "source": "Nilepost",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-14T16:05:01Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "cd4d3d7064c9",
+  "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+  "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-14T16:04:10Z",
+  "summary": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "122c0c4d9400",
+  "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+  "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-14T15:49:50Z",
+  "summary": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "99e54134509f",
+  "title": "Trade wars, real wars and the economics of the G20",
+  "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC",
+  "feed": "BBC · Business",
+  "published": "2026-12-14T15:44:55Z",
+  "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "d4aed0730f87",
+  "title": "If This Correction Turns Into a Stock Market Crash, Warren Buffett Said This Is the 1 Move Every Investor Should Make First",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGluS2k2MUFlS0pTNTFPb1hQcXpiRHZjbWNlX2tDNmlnNTdxYmVhUHhDb2RiOWpPQTRqb2VGbWJ1dVdrOXFZWG5FU0dJSFlNNVJ5dVdVSDJNSmh5N0dyd193eVFtZGtQN2FYS3NJRzZvX3JLZzlsWkxENk5uS0dnRnpyUzdjQ1VYVjhxbEVDemNCV0x2MGpBbV9PNFlrcklqaVhwakZ1NGkzbkhmbHVENTEyc2RJa3ZLVDJV?oc=5",
+  "source": "Nasdaq",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T15:20:00Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "c320b2a03801",
+  "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+  "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+  "source": "CNBC",
+  "feed": "CNBC · Politics",
+  "published": "2026-12-14T15:00:11Z",
+  "summary": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "a0ccd885a0d8",
+  "title": "What's happening with BP's sell-off in the North Sea?",
+  "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC",
+  "feed": "BBC · Business",
+  "published": "2026-12-14T14:38:35Z",
+  "summary": "BP agrees $3.6bn deal to exit North Sea after 60 years. But what could it mean?",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "5f8717a83e96",
+  "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+  "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+  "source": "CNBC",
+  "feed": "CNBC · Markets / Finance",
+  "published": "2026-12-14T14:35:08Z",
+  "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "133ee9f847e2",
+  "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+  "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+  "source": "CNBC",
+  "feed": "CNBC · Technology",
+  "published": "2026-12-14T14:32:45Z",
+  "summary": "Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.",
+  "categories": [
+   "AI & Tech",
+   "Politics & Policy",
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "142736f52dda",
+  "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+  "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+  "source": "CNBC",
+  "feed": "CNBC · Markets / Finance",
+  "published": "2026-12-14T14:31:33Z",
+  "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+  "categories": [
+   "Economy & Fed"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "7f171f047f8a",
+  "title": "Oil Rebounds from Recent Lows as Geopolitical Risk Counters Oversupply Concerns",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaVVRZGd0N2cyZFZiZUdLQ0VBc2UxUlNvOVRPbXV5MDNqSzJta0tnVkw5SHhhN0x6S1JXYVdKcU9ZUjNBWFp4ZTZSTHFYcmN2SEZRemkxWmFTUmdDZlNXMFd0NWlPZktPTTdLMms1MVdFWWtmV3VUVjVfZXRXbjBaa1hCeTB5T3cxbEZiVFp5VVpKNkVmcDNwREJraUtZSkYzVTRSeEVsZ19tR1d6OEhza2VyTzF0UVE?oc=5",
+  "source": "kalkine.ca",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-14T14:17:00Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "7ce75313a808",
+  "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
+  "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-14T14:02:51Z",
+  "summary": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
+  "categories": [
+   "Social & Consumer"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "c6e0af663ac3",
+  "title": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy",
+  "url": "https://www.cnbc.com/2026/12/14/anthropic-stock-analyst-ratings-price-targets.html",
+  "source": "CNBC",
+  "feed": "CNBC · Investing",
+  "published": "2026-12-14T13:53:00Z",
+  "summary": "More than half a dozen major banks, including Citi, JPMorgan and Morgan Stanley, initiated coverage of Anthropic this week.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "98e5ae755631",
+  "title": "Here are Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more",
+  "url": "https://www.cnbc.com/2026/12/14/big-monday-wall-street-analyst-calls-like-anthropic.html",
+  "source": "CNBC",
+  "feed": "CNBC · Investing",
+  "published": "2026-12-14T13:51:22Z",
+  "summary": "Here are Monday's biggest calls on Wall Street.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "9cbc67ed08c6",
+  "title": "If the Stock Market Crashes in 2027, History Says These Investors Will Be the Biggest Winners",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVW1uTmFrY0FzamVCRUJ2NFNJUENXSWtjZldtbkhKWU5tWTJCTEtUT3BtMTNibEdQLUZ1ZkxjVVhPd2ozQWliY3MwaElXaXNING1BM1pTdVBtcDR0NUVSdS1CWUN4MlRFRVFoQXN1a25VZ05qMzNIaGx1TWJLWUZlaWhPU0RoYllWdDAyRFRqRmdvNmpHTlBQUmxmLU84bGpTc3pGUkhmajZwX0lnVno5Wklfbw?oc=5",
+  "source": "Nasdaq",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T13:41:00Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "a0c7dea2e298",
+  "title": "Mega rich Americans are silently leaving Trump’s stock market. Here’s where their money’s going instead",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUx3YnBBUGZmVDJmSUFTOTNMRUF3eXpiT2dfc3Z0TnRfZFUzX2F0RW00ZU9iQjFZS1JJTXc4ZmJicE4xNi1CbGlWU3hsM0k1MW1XU3ZmUTlYVFdTNTR6dHdVVWY3ZFo5d0xuQ05CcE0zTHVnX05tSmZRSEZaR2tyV202cHhUa3dZdE9pU0J5VHg3VTFYeGN2T0NrcDNVei0wQ2tV?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T13:15:00Z",
+  "summary": "",
+  "categories": [
+   "Politics & Policy",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "d6e44a0756cf",
+  "title": "Sensex, Nifty slip in early trade amid global market sell-off",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzRGNnpJbTlRbWxnT3pZTGgya3lYc0VoT3BHSFd6M1B4QllYb00tT0VHSzRkN3lZS3BKWEtrRFhVT2h6VU10TlgyS1JtaHJHeGFMci1fSm5JZ2pYaWF2eGxLLUFvLUJBSnBWMVJBWWZ4S2tFMjItTTkwakhSSHhBQm1Zd2RHeTNlZGJLSHh2WQ?oc=5",
+  "source": "DD News",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-14T13:09:05Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "44f9771d88ec",
+  "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+  "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+  "source": "CNBC",
+  "feed": "CNBC · Economy",
+  "published": "2026-12-14T13:08:20Z",
+  "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+  "categories": [
+   "Economy & Fed"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "3a7cc86546f1",
+  "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+  "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+  "source": "CNBC",
+  "feed": "CNBC · Technology",
+  "published": "2026-12-14T13:08:19Z",
+  "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "40bc0bebeabf",
+  "title": "Pakistan Interest Rate Decision Today: Markets Expect SBP to Hold Policy Rate at 12%",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRjZBbE45clZIdzR1VEltRkY4UkZCeWh5eTZXT3poZ08wQUY1ZEp6SXlJaEV1LW05Ti0zVlQzbWwxTVFmbEZWWk5zY0gtWkk2ZUx1Q2JZQ2FJMFU1SWNFVEw0LWhvMW1rdHBFc0JrR3VVYkpsNndOaGh2Zy03M3dudU5hcXpEUXNqUlRmdl9uZTVfSFdmVVJBMTJRRGhMamZpb1huRGpGaXBFVDhiZ3JsRzFfS3hELVYwY3RMQUZKRmM?oc=5",
+  "source": "Pakistan Matters",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-14T13:04:54Z",
+  "summary": "",
+  "categories": [
+   "Economy & Fed"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "cc6d95b2bcc4",
+  "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+  "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC",
+  "feed": "BBC · Business",
+  "published": "2026-12-14T12:53:07Z",
+  "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "34746ed6217e",
+  "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+  "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+  "source": "CNBC",
+  "feed": "CNBC · World News",
+  "published": "2026-12-14T12:13:32Z",
+  "summary": "The deal comes ahead of BP’s Strategy Day, where investors will look for clues on how CEO Meg O’Neill plans to invest the company’s Iran war windfall.",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "073b24ecf304",
+  "title": "Stock Market Outlook For 2027— What Investors Can Expect In The First 6 Months",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWnRwc2NwUkF6X1ZBTGZHVlI4a0djb05fcFF3am5MSkhhVDZzbXZpdk5CTzlnU3ctUXlMX2FPUHJoN2x6Y2wyRFRuYjZWS0F6STFiUk5NdExLQUFZVzY1Unc2RENnQVFxMFIyeS1QZ09oeDE5Y3BYWlA1TUctUVBxcEpXSi1hMTdMazRKQXFNOHJDcXhjbjNlSkktcDdTNWxXaTVMTGZFM280SjVXeVVyTlA5MHVQRE5N?oc=5",
+  "source": "Forbes",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T12:00:00Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "867cb32698a5",
+  "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+  "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+  "source": "CNBC",
+  "feed": "CNBC · World News",
+  "published": "2026-12-14T11:57:02Z",
+  "summary": "Rio Tinto plans to invest an extra $4 billion in copper projects as CEO Simon Trott sees opportunity in data center demand despite the AI sell-off.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "6cf0917902f9",
+  "title": "Oracle and Anthropic divide the tech trade",
+  "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
+  "source": "CNBC",
+  "feed": "CNBC · Technology",
+  "published": "2026-12-14T11:49:05Z",
+  "summary": "The AI trade is in focus as the G20 meets to discuss tech safety",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "00af00f4e98f",
+  "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+  "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-14T11:40:20Z",
+  "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "76dedf64235f",
+  "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+  "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+  "source": "CNBC",
+  "feed": "CNBC · Economy",
+  "published": "2026-12-14T11:07:32Z",
+  "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+  "categories": [
+   "Economy & Fed",
+   "Geopolitics"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "1fd964d6d508",
+  "title": "How a Tiny Chip Became America’s Biggest Weapon",
+  "url": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-14T11:00:13Z",
+  "summary": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.",
+  "categories": [
+   "AI & Tech",
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "6ba7e582e2da",
+  "title": "The Stock Market Is Entering a Historically Bullish Year: What 70 Years of Data Say Will Happen in 2027",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZEJfWndFVElNOVg0VWRGaWhqd2VRMGlFUWt3bXlxVldJaFFkdWVWZloycjdsSk9QWHRTZ1drbnpvcmgxcVIxVnZxUVcwMUhDUzZ4Smh4cENNU0tSM2RoemllYVlBNnR4bDNSVllqMHYtazVvNkViV3VIc0Q3bUxnWjNHbmZyeWhKSWZ6YmZkeEhUcHVBbXZIcFQzSTNWX3hkOVItXzc4QnVBaHpGcFlsNmlzZ1RPbm1zMDlB?oc=5",
+  "source": "Nasdaq",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-14T10:20:00Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "70bc8ed52f78",
+  "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+  "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-14T10:01:39Z",
+  "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "c08b14062405",
+  "title": "2027 predictions: Geopolitical scrutiny, AI-powered payments, prediction markets, and more",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHVfSTFueFVuQ2M3WXYzYWI5S0dpMjNsZ3p5QjZPVjRaTVlxVU94ZmFYU1phNGFxamtsNGplVFlGbkJhaFJ4X0l2ZkVxZFBKYXliRFBYbWpDWklNOHRwcm04QmNrS3dBWkVuMGlCNjRiamxxWE5CUEtuU0wtZTQtVnpRYkxRS1FRamtzbWp5dzdfVFB5UVpxTVEtVDB6Ul9PQWZIbU5MUm9qWHF2M3E5Q2hyVzcxb2RnMWhkQnJVUUtvTFgyUTNqUGNB?oc=5",
+  "source": "Finextra Research",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-14T10:00:00Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "7a0b490271e6",
+  "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+  "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-14T06:49:05Z",
+  "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "7ca9a2e66f56",
+  "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+  "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+  "source": "CNBC",
+  "feed": "CNBC · Politics",
+  "published": "2026-12-14T06:27:40Z",
+  "summary": "The trade wins with Canada and the EU have strengthened Modi's position in the run-up to the finalization of a trade deal with the U.S.",
+  "categories": [
+   "Politics & Policy",
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
   "id": "1e2c19aa6645",
   "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
