@@ -17,9 +17,10 @@ A GitHub Action runs 4× every weekday and 1× on weekends, saves new stories to
 ## 📅 Daily digests
 
 <!-- DIGESTS:START -->
-**Latest:** [2026-12-15](digests/2026-12-15.md)
+**Latest:** [2026-12-16](digests/2026-12-16.md)
 
-- [2026-12-15](digests/2026-12-15.md) — 133 stories
+- [2026-12-16](digests/2026-12-16.md) — 41 stories
+- [2026-12-15](digests/2026-12-15.md) — 185 stories
 - [2026-12-14](digests/2026-12-14.md) — 139 stories
 - [2026-12-13](digests/2026-12-13.md) — 85 stories
 - [2026-12-12](digests/2026-12-12.md) — 120 stories
@@ -32,7 +33,6 @@ A GitHub Action runs 4× every weekday and 1× on weekends, saves new stories to
 - [2026-12-05](digests/2026-12-05.md) — 69 stories
 - [2026-12-04](digests/2026-12-04.md) — 289 stories
 - [2026-12-03](digests/2026-12-03.md) — 222 stories
-- [2026-12-02](digests/2026-12-02.md) — 188 stories
 <!-- DIGESTS:END -->
 
 ## 🔎 Searching the archive (great for interview prep)
