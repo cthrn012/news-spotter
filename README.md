@@ -19,7 +19,7 @@ A GitHub Action runs 4× every weekday and 1× on weekends, saves new stories to
 <!-- DIGESTS:START -->
 **Latest:** [2026-12-18](digests/2026-12-18.md)
 
-- [2026-12-18](digests/2026-12-18.md) — 25 stories
+- [2026-12-18](digests/2026-12-18.md) — 144 stories
 - [2026-12-17](digests/2026-12-17.md) — 249 stories
 - [2026-12-16](digests/2026-12-16.md) — 242 stories
 - [2026-12-15](digests/2026-12-15.md) — 188 stories
