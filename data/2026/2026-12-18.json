@@ -1,5 +1,32 @@
 [
  {
+  "id": "2dd73980cdee",
+  "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+  "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2026-12-18T23:48:00Z",
+  "summary": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
+  "categories": [
+   "AI & Tech",
+   "Politics & Policy"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "20cd65909046",
+  "title": "Micron vs. Marvell: One AI Stock Is for Buying the Dip, One Is for Holding Fire, Says Top Analyst",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZnY4UUt6d1RRZnZ0V2djb0FwWm0tdUs0M1VVMDlCelh4d1M0QWdvYlNzWkZLMTd6cDJpb0VQQXJCVmpLWVBpUzJDMmxDOW1CTXNBMFNkVTFPbEJZWDNCWVFmZ0plYWZWcTVWODZ2MEJKb09pamVaNUozblViOWM2ZW9meGtfNzU5Qy0tdzl3dld6UzQ?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-18T23:24:08Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
   "id": "3946dec56fcd",
   "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
   "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
@@ -22,6 +49,20 @@
   "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
   "categories": [
    "AI & Tech"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "d88528fd39d9",
+  "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
+  "url": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-18T23:08:14Z",
+  "summary": "The frontier AI lab reached $155.07 a share as investors rushed to buy into discounted tech stocks, capping off a three-day rebound for a sector that has been hit hard by AI fears.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
   ],
   "good_news": true
  },
@@ -331,6 +372,20 @@
   "good_news": false
  },
  {
+  "id": "a12f4d9fbf1f",
+  "title": "US Stocks Surge for Third Day as Confidence in AI Trade Returns",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjNILVVMTGVRQkRYaV9pcHRlMndjMlEtUEduRlpNMUJwdDd3TlUwQVBkZGhsSEdCcGxhMjZLZjJLUVZEdXItRlRiNHJEY2dZV05hRkhpZ1l2bnZMb0x4a1JVZzBsUnQ0YmxOME5BSHdrRlE2N2R2bmRKQVl6RDQtaTVsZVlrb19RRHc0eU9URGpSOVBGNVRZd3NVUWN1bGxJN05WS3J4ek5Cc3BfSXBkdS13?oc=5",
+  "source": "Bloomberg",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-18T21:41:34Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
   "id": "63a2bf0d9360",
   "title": "Bulls Keep Running; CrowdStrike, Tesla Lead 17 Stocks In Buy Zones",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5",
@@ -429,6 +484,20 @@
   "good_news": false
  },
  {
+  "id": "7b523757d1ed",
+  "title": "The stock market is not the economy. Or is it?",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUktVMXdfQU1BRHBlM2p5eWx3VFE5TFdKOXVwVGlQeXptUHJzSmtfN1NEcG1IdHVTbDhEdlZGM1JQZUN1WWI4MnBIX2czOXVSa05ZTVFpY2dVQmZwR0tzcFlIUU41d3ZKN3FlSmtoTWRBVkd5LUZ6SjVEQnFlTy1XSzBTelZqR2JnU2MwNkhoZExGV2tVOHZfWElYeXRRYi1H?oc=5",
+  "source": "Marketplace.org",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-18T21:31:00Z",
+  "summary": "",
+  "categories": [
+   "Economy & Fed",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
   "id": "9300250b8464",
   "title": "Gas bills to rise by £237 a year from January",
   "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
@@ -476,6 +545,19 @@
   "feed": "CNBC · Top News",
   "published": "2026-12-18T21:04:43Z",
   "summary": "The one guarantee for investors in the final trading weeks of 2026 is that things could get very dicey.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "9d2efdf467d4",
+  "title": "US stocks rally to the finish of their best 3-day stretch since two Aprils ago",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcngwOG5WNFdUVC1rWVZucGplTVlKRGU5dlhMMUNQUFFpakRPcHAxUGhmWWZEM0NLblRtZm96NC1rNk4xZDJ1dENrQm95b1BESG02UjN3Z1p3VFhuVTI2aVV1Mmp0ZmpQSng2aXh3WjZNZzNKb3VjUTgyUXVOM3pRZGt1eHZBYUE?oc=5",
+  "source": "Yahoo! Finance Canada",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-18T21:03:35Z",
+  "summary": "",
   "categories": [
    "Markets & Earnings"
   ],
@@ -589,6 +671,20 @@
    "Economy & Fed"
   ],
   "good_news": false
+ },
+ {
+  "id": "63602fdb61ef",
+  "title": "S&P 500 gains another 1.33% as rally broadens beyond AI stocks",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRHBiVUF5eGFBLUR2RFFFbk1zbEVjYVkzMFp5N3Nkc3F0V3NuLVpldk10UG5CazNJeUVYVHpCNXJhSGFTWWllTXBuOS1OMm83M09LTXRLVklqT3RkRlV5WVlVVGx5OEp5UndZMXBYN0JLY0lxcW5BVi1YVHBRMG9CdzdsUXFJeU5kS3RxZHdFdFI?oc=5",
+  "source": "PrimeXBT",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-18T19:02:31Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": true
  },
  {
   "id": "72b14db4494a",
@@ -1579,6 +1675,20 @@
   "categories": [
    "AI & Tech",
    "Economy & Fed"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "07820b3f23ec",
+  "title": "Dow Jones Top Energy Headlines at 7 AM ET: Oil Declines; Market Caught Between Geopolitical Risk, Rising Supply | A ...",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVlNEY1NNZTVRRE00Z2doV3ZzbldiSENQNVN0d3RRaHI4ZTVRYlhFZ0kwQ00wNGluVDFrbW9XaDE2b3l4bXVqVlZfbGpoeWttZ3lYdWNMY01MZVJsekFKaWNSZWNSdWV2azlrbGVkQ0NaaDNrN2RJd091YmdhTnZDNU8teXN1NFRVUFJqU2l4SVRjNGM?oc=5",
+  "source": "Moomoo",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-18T14:38:25Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics",
+   "Markets & Earnings"
   ],
   "good_news": false
  },
