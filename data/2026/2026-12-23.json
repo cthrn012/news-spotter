@@ -1,5 +1,19 @@
 [
  {
+  "id": "977df048ba1d",
+  "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+  "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+  "source": "CNBC",
+  "feed": "CNBC · Top News",
+  "published": "2026-12-23T23:58:09Z",
+  "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+  "categories": [
+   "AI & Tech",
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
   "id": "ac417ac2a8b4",
   "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
@@ -12,6 +26,21 @@
    "Markets & Earnings"
   ],
   "good_news": true
+ },
+ {
+  "id": "7250380c2c85",
+  "title": "Stocks Rise as Consumer Spending Offsets Hot Inflation; Super Micro, Disney Gain and Hub Group Sinks",
+  "url": "https://investorshub.advfn.com/market-news/article/42321/stocks-rise-consumer-spending-super-micro-disney-hub-group?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-23T23:40:45Z",
+  "summary": "Key TakeawaysU. S. stocks closed higher on Wednesday as stronger consumer spending offset a three-year high in core inflation, with the Nasdaq Composite up 1.",
+  "categories": [
+   "Economy & Fed",
+   "Social & Consumer",
+   "Markets & Earnings"
+  ],
+  "good_news": false
  },
  {
   "id": "46d73c7ec340",
@@ -27,6 +56,47 @@
    "Geopolitics"
   ],
   "good_news": true
+ },
+ {
+  "id": "fdae544fd506",
+  "title": "This AI Power Stock Could Be Your Ticket to Millionaire Status",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZG8yR011R1pLME0wa1ltSlYyVENhcGVrbmhqQi1ocm5rWEpUbkxuWjkxLWFmQTNQWExXT2Z6S1VMTGdpRm40djJnbHBscVJUV2hxSW5vZFczYl9iVF96cW1TYzROSUVqaXJ1U1Z4bmlacnBjV3dENS1iYXVqOHNuWXJkVjVhczRxZHl6RzBXcw?oc=5",
+  "source": "Nasdaq",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-23T23:34:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "742aa8f8bf83",
+  "title": "U.S., China Extend Trade Truce for 6 Months. What It Means for Stocks.",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR2JhaXZmT3pTZExRWkxvUV9ieU9memtNSUtSMGwtbE9wazdKdHFoVW5UYTV3X2VHRXlVMGRZTnRqSVNXanpvMzN3VVdVX1dGNnNmdTFrWDhTckJSTnBfdU9kNGQtWFlTUGxWVHNzbXpKQU9KNk1MLVlGbjY1VlMzcWtjSQ?oc=5",
+  "source": "Barron's",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-23T23:27:00Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics",
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "51432552497d",
+  "title": "Best Tech and AI Stocks to Buy in 2027: JBL for Value and AI Growth",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSV9uMDhYa2FwNk5LQXVXNUV5aW1kajdyWkNScXA0a05iOTlNcUlLWlozZ1ppOFp0S0ljYTNmcWs5WXFmMnF0Yy02cTdSVU9tYXBfekpBVll1T2lXaGtQb3FaVmo2ZlBiMFRXUk90WkFQNUhPTV84ZWYwZExXSzk4aGZnWERQd2ZSQlo1ckpWMHc?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-23T23:20:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
  },
  {
   "id": "1d560ed6e625",
@@ -345,6 +415,20 @@
   "good_news": false
  },
  {
+  "id": "3b418d6b1915",
+  "title": "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions",
+  "url": "https://www.barchart.com/story/news/9418920/stocks-finish-higher-on-positive-us-economic-news-and-easing-trade-tensions?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-23T21:33:44Z",
+  "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.82% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.65%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.22%. March E-mini S&P futures (ESH27 ) rose +0.82%, and March E-mini Nasdaq futures...",
+  "categories": [
+   "Economy & Fed",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
   "id": "95fb40c6cb47",
   "title": "How major US stock indexes fared Wednesday 12/23/2026",
   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html?.tsrc=rss",
@@ -439,6 +523,20 @@
   "good_news": false
  },
  {
+  "id": "3b2cb1ab872d",
+  "title": "Australian Stock Market Today: ASX Futures Gain On Steady US Inflation Signal",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM216SURzckNGWDBqYUQyVVRaVWRRaWxLRWlsQ0pmR1Nzb0hjMEkxV21LMzBmU2pyTmZrZGRJa2UxXzVyT0V3Snc3WjZNQXowYmpsTDFvdVpFM21Za0Y1cEtnWElLMFgtWGd3NVhNbTZSSDU0NW94SEhjbWRfd083R29FUkUzVC1GWjdUa1RVMVEtdVIzM0d2bUFpODlvZ1U?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-23T21:12:08Z",
+  "summary": "",
+  "categories": [
+   "Economy & Fed",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
   "id": "cd170a6f3d74",
   "title": "Stocks Post Healthy Gains as Risk Appetite Returns: Stock Market Today",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1NGM0VMcTk4NUpBMkRIeFljU2hlMkNEbVM3YnZaT0hqdkRzUHJCa3A1ZzUyd0NWZVBETnFjRTBuVVNPT2VVem1ZX3o1T3h1ZGZHN2VJcjBqM1JveHdoTnhORGpWMV9PT3JSVzFoMk5yMWVqVnFXaXh4aHBUNkVWTG5ERXZvWjNJTDFzdGdaT01XbkZwNXdwUXdvbEgtRkxGNzg0SzFQSGZFZGxmQ0tXeC13?oc=5",
@@ -518,6 +616,32 @@
   "summary": "",
   "categories": [
    "Politics & Policy",
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "5574de53bb10",
+  "title": "Sensex, Nifty open lower amid crude spike, geopolitical tension",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ29QNkFVd0ZYZWZXQkxBa0hSZVlTU0hYb2kwdEhnMHRQYmlUVE5memlRMUpPUmJkZWtQN193TjVYaXpMTV9iNjBjYWJ1N0hwa3cyaDVXMk9GemNrb25hUWpoQkxDRVdWTEZlTTdvRU5paUlJcjJaZGg5R3N6bjBnQjNoSnJtTEo3OElSdWNnLU8?oc=5",
+  "source": "DD News",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-23T19:45:07Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "e5f203a9f0ff",
+  "title": "Sensex, Nifty decline as geopolitical tensions and rising oil prices pressure markets",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNnEtOEpza2RBX1U2Z3VETVNvOG5wcW9yYXJscFY1Ql9YbjNRZDctR2thT08zclRnbzVVSmtvN29UMzdTSGY2MzBtSnFpRWhlU3lFZVRYNk13UEdRakRYR09wR28tYmJldHhDZjVOZDFwZTg4engxUVVWci1NWU5STGhNR0JtdndtX2dXU21tenhlcU9ZWUE4NGI2YWE2bFZBNFpaeXdWTnhNeHdZYlF3?oc=5",
+  "source": "DD News",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-23T19:40:40Z",
+  "summary": "",
+  "categories": [
    "Geopolitics"
   ],
   "good_news": false
@@ -1783,6 +1907,19 @@
    "Markets & Earnings"
   ],
   "good_news": true
+ },
+ {
+  "id": "98b66000b57a",
+  "title": "Markets ease amid geopolitical caution; metals outperform",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZlVzUGJxT01vUFhFY3JRNzJXcDczT1FfZFlXUzMtQ3FNYU93WU01QzFVTXFBZUUtay1aQjZJS01NdGlRNVV0WkdWWGRhY3Jta0xYaXo5a2VYOXdFM0VkSW9jOUNqckpXMUtCeHl4Q2VuZ09ZYzVFaVpxNXYxdzVOOEdxbnBPU0tCdGc?oc=5",
+  "source": "DD News",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-23T12:02:55Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
  },
  {
   "id": "5b6e49c578e7",
