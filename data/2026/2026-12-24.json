@@ -1,5 +1,34 @@
 [
  {
+  "id": "2089f9b7a17c",
+  "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+  "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2026-12-24T23:48:01Z",
+  "summary": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation.",
+  "categories": [
+   "Politics & Policy",
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "198f2bb69749",
+  "title": "U.S. Stocks Fall as AI, War Worries Return",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg?oc=5",
+  "source": "WSJ",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-24T23:38:58Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Geopolitics",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
   "id": "242f53049d21",
   "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3lyOHZyZWZhZFRQNjhpM3BBaHEyUmlxQ1ZORnFtN1hSUDRMa19xSlZSRlNqdlJwMHFUWFNYcUZaUFVKaUlNWTRUX0xOd0ZpbENFV0tYUzgzQlVfb2QwdEVmOFZ1Vmg5WmJKRDRKZVczSnlaTW5wVk5pUF8ySEh3UG1waWpuYVZIRWZOa1p2ZEhsbGZDbnBTdjJ1cnQ4UlR6M1kzNGZtbW1mWUE?oc=5",
@@ -8,6 +37,47 @@
   "published": "2026-12-24T23:31:33Z",
   "summary": "",
   "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "8c64998a6642",
+  "title": "Wall Street Is Betting on Cheaper Oil in 2027. Somebody Had Better Tell Tehran",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RsOHpXb2FyQm9nQ2k5U3NUM3RPM1o1SFdyekhRMEg5Z1JscU9vWkJGdTZUbUhFdjQ4bmRtTkl3WlRUczZrNjU2N2RNXzNtekc3blU4aXVOcEJOX3VZU0dqOWlYbEduTUZJdEJJRjFNMllJcUo2d2NGcWFocGNsX1FIdw?oc=5",
+  "source": "The Dark Side Of The Boom",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-24T23:30:39Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "eef885bca873",
+  "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT0VVSzRHeW5jSUVFRWEwaWthazJHSWNSS1Z6RENtZ0lOYWVCaTc5aFVuRjJPclEyZTE2ZGEyaUt4RVY4c2N5Y0stSV9qMWIySnFPdjkwS2o1MnhrM0I3NkxqenVmSjdla0ktUVBZLWxBMmxpd05vSTg0SHp4cnVaVnEtMmpXV0lKdnZGajlLcEJySXJ3elE?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-24T23:27:17Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "e906040002de",
+  "title": "Oil Ends Flat as Trump Dials Back Iran Threat; Brent Still Set for 48% Annual Gain",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IamhVSVJjNmVQTWJDbk1LZ0lvZXFra2NiUW00cXVmUTVNemQwQ0pzYWxHQWVjOFpPVHFURVBCUFROamdGLUhJTXRZdFpBQlQ2NUZMU01WWjZ5eWdHSXN6THM2NW9yM05hM1dicENQU3lSUXk0OVE?oc=5",
+  "source": "BigGo Finance",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-24T23:25:00Z",
+  "summary": "",
+  "categories": [
+   "Politics & Policy",
    "Geopolitics"
   ],
   "good_news": false
@@ -49,6 +119,20 @@
   "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
   "categories": [
    "Politics & Policy",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "9937f205c4a2",
+  "title": "Crude Oil and Nasdaq Outlook: Geopolitical and Cyber Risks in Focus",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSS1qXzhaOFQ5dndwWUluSXpQYnUzVG5ldFlyUWExZjhIUENmRWJzS0hVUERpR2Y3WHQ1RHEzYWJaQVVvWUxQUHE4aG1nR1l1QmVQVHVMSlFRbWV4bVlrQi1sNTJtaVlZd24wWUpzNm1wbG1sYkNlbEtCWGhUNEhoa2xJTHdjQUJpYXNfendFTmRRckVXZEhHOGFsb0YtZm9GV3poVDdOMWFwOHhHNFhqMWZjaw?oc=5",
+  "source": "Forex.com",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-24T23:00:32Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics",
    "Markets & Earnings"
   ],
   "good_news": false
@@ -172,6 +256,21 @@
   "good_news": false
  },
  {
+  "id": "2eb72d12be7e",
+  "title": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWxZRXVrTk1aQnFET2x4UjZYdElDV016cEJTSTUzclN0OG5XSjB1X1lBVm9DT1dJbGY2M1phanhFWXJ5cFEwX2U1a2k4aUdzdDMtVXlFdW1FRVFBbFFmRUtTLTY3N2VERkladExNcURuTExDdjN5dGxrSG9VU3JGaENyX2dxWllJNFlSVm1tWmJiN3FzVGVacTZjT3Fpb0E?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2026-12-24T22:11:26Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Geopolitics",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
   "id": "88c66ba33b7f",
   "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/?.tsrc=rss",
@@ -223,6 +322,19 @@
    "AI & Tech"
   ],
   "good_news": false
+ },
+ {
+  "id": "2aa85c4b5707",
+  "title": "Prologis (PLD) Beats Stock Market Upswing: What Investors Need to Know",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUGpwQUdiRWk4LW1fVEplaTVlVDUwekY4QVBEekxSTDZTR3cxeEtsOGZZYlpSMHYwX3ZCeEprclk1b29uXzVUV2RNTVV4WjFqMGJSZzFnT0hNMHJxRXFmMTZGN1JwdWZmUXJoNUpHVTBRbGZVMXNGamR2SEMtdVNOMVpjb3pGNVk?oc=5",
+  "source": "Yahoo! Finance Canada",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-24T22:00:01Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": true
  },
  {
   "id": "4e26a79dab49",
@@ -328,6 +440,32 @@
    "Markets & Earnings"
   ],
   "good_news": true
+ },
+ {
+  "id": "4d6621b3c24f",
+  "title": "IBM (IBM) Beats Stock Market Upswing: What Investors Need to Know",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXpSc29CcDVYTVh0blRzTHdiQUo0SGt1aVJsUGk3M25KVnB0YjFOa1p6Vm8xa2RBRlUxQjRGcTdvU0pDODVvUnl4aHJPYTcxc1ZnZy0zV2d0Y3h3bjNvNHUtWExyTmhkZm5WcVZXZ2dGZ0xtLXdTdUlIWlpUWmIzbk1ucW1GRjhNdHRxTnN2dkRfVENWZ3c?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-24T21:45:05Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "fd8a8e2623bc",
+  "title": "Why Progressive (PGR) Outpaced the Stock Market Today",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWFhfclF4ZDZFWjhHRURidzR2c29hRkRhRTlQX0V3TVEzcU1qM1l5b2YybUZGdFdsLWtWT3ROa241Z2tSR1BKbEd6bDFoU1c0cmlmU0Fqd0FuUmFLbWwydGxELUdpc1JPeWZEcnZCdG5vMFByYWpoSTJDZnFLT0I2dVFLZFMwMmhxelFRMV9QODRiTS1FdEhnYm5vdE5FNTkw?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · Stock market",
+  "published": "2026-12-24T21:45:04Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
  },
  {
   "id": "4f2f4423bd73",
@@ -1293,6 +1431,19 @@
   "good_news": false
  },
  {
+  "id": "1cad35e28955",
+  "title": "Former Head of Norway's Sovereign Wealth Fund: US Exposure Should Be Sharply Cut, Pivoting to Europe and the Global South",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ORWtXaHBzZlpLa2lqUDdTV1N1azg5MHRYLUJwbGt3YTdyOGlkSnRiTFJmNHk1NTRkX3RkYjhPall5Mld2bU9fZklnUnotdU9ab0c4YXJRcVlZV3E2em5wTkZhYkphcjdtUUppSDUwUnFLdlJDMEE?oc=5",
+  "source": "BigGo Finance",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-24T14:51:52Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
   "id": "3f00ad0bbaf1",
   "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
@@ -1366,6 +1517,19 @@
   "source": "Ocala StarBanner",
   "feed": "Google News · Stock market",
   "published": "2026-12-24T14:23:00Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "6a8f63c03899",
+  "title": "3 Aerospace-Defense Stocks Capitalizing on Growing Defense Spending",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWW1vM284UlBlRnZqSGdJN2VNOWp2N0dxamI5Mi1mOS1HTFFFME5EWnRaRUZadHBGckw3RDBFdF9EYlpBQjRHMjJaZVI3ZnN3aGRvR0w1aDNtVFdNRlRvdm1uVi1mMmdlSm9nb3A4NDhQNjRfSWJKc3hST1ZfaWw3NW1vMno3VjJOUDlFV24tTWVXTFlGTHRNQk9Rc0RpckplZEc0UVp6N2FYUjF2dTV5SmFGcVoxRlljMjBDRENSTmp1SkMwQWhLeDJMSEFqeGhMR3c4Vmw3dXVoZTVNSTZGWmVvOXdIdw?oc=5",
+  "source": "The Globe and Mail",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-24T14:22:36Z",
   "summary": "",
   "categories": [
    "Markets & Earnings"
@@ -1922,6 +2086,21 @@
   "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
   "categories": [
    "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "e948b5dff7b2",
+  "title": "Oil prices tumble more than 3% after Trump rules out immediate Iran strikes",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaF9xRF9OT2FxNGhvN1pEc2loWlJHdWxhcTZGX0JFYjhsX1gwNzJiMWxkemVUdUpqUWthVXJqNGxRODVLVUhxT0FvSkRhT2otcWdUZGh3QjgzbU9hR1NXWEl2Z2JzWmd3ckNMSEI0UWtJQ3FjenpyWW9vaDNlajFMcWE1SmVVdkwyTDYxSnhCVDlFM3M4VVFHWmJWR0htU2J6T204?oc=5",
+  "source": "CEO Economy",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2026-12-24T05:28:55Z",
+  "summary": "",
+  "categories": [
+   "Politics & Policy",
+   "Geopolitics",
+   "Social & Consumer"
   ],
   "good_news": false
  },
