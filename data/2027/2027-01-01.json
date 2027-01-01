@@ -1,5 +1,197 @@
 [
  {
+  "id": "ef2f864fe1d7",
+  "title": "Oil futures jump as U.S. strikes on Cuba spark geopolitical tensions",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaWxiemI2cC1Kd3NCb1MtWGtxZDA2NDlGZWVRRTRPUWJBWVBFbWtLY0YwSG5XQ05lcTJ0U29pY2lRZU50YXVmU3JtTkNMOU1CUHVCUVJCQWhZMW5VMUU0QmhlLUFVcnBCNkVyV201OHFmTTVBUEV0aXk5TThYcEJKNkVmUFN1MF9UQUp0WVRwaThETnhGdzZlMUZqSll0RWFMLUpfa0dfVjZNdkg1akYwZGtSaFo4UQ?oc=5",
+  "source": "scanx.trade",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2027-01-01T04:28:30Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics",
+   "Social & Consumer",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "f98e7f950aef",
+  "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+  "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC",
+  "feed": "BBC · Business",
+  "published": "2027-01-01T04:10:27Z",
+  "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+  "categories": [
+   "Politics & Policy",
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "7a2db611f5d3",
+  "title": "3 AI Infrastructure Stocks Riding South Korea’s Export Boom",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnRROFQ3MTNwZU5ON0hDZXdIY2RWeXFyQ0wzNmRaMlMybnY4Smx0ODFoQ0t4QzI0MUNiQk1SLUd1aVFOcGx1b0pnSFBFRUZrZHlpOEhUbjYydGtGT0dpOUpKOGpyUlZJa1BIYlBhcjhSeEhqcTBHNlhjS1FFRTJMNExBYXBqYjhxakowUWJDQkh2NHJiVnNTUWZ0YTZaUQ?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2027-01-01T03:16:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "a3abb47f3762",
+  "title": "Markets are closed in Asia, set to reopen next week for the new year",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/markets-closed-asia-set-reopen-030235213.html?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2027-01-01T03:02:35Z",
+  "summary": "TOKYO (AP) — Market trading was closed Friday across Asia, including in Japan, China and South Korea, for the New Year’s Day holiday.Wall Street finished 2026 with a broad sell-off.",
+  "categories": [
+   "Geopolitics",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "d7c818c9e14b",
+  "title": "The Stock Market Is Showing Something It Has Shown Only 4 Other Times in Almost a Century. History Says How Stocks Fared From There.",
+  "url": "https://www.fool.com/investing/2026/12/31/the-stock-market-is-showing-something-it-has-shown-only-4-other-times-in-almost-a-century-history-says-how-stocks-fared-from-there/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2027-01-01T02:57:02Z",
+  "summary": "What happened to the economy after the two averages crossed made a big difference in how stocks performed.",
+  "categories": [
+   "Economy & Fed",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "f934f7f9ef03",
+  "title": "Nasdaq 100 and S&P500: Futures Break Support as Stock Market Selloff Deepens",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUTZWcnlOelBRQnEyYmNYZzZHaFEzYXRIYWlmb0VJajhlMXJTQjQxanRwZHdPc3h1djVidjdzR0txSDk5dDJCZV9VOFBzbUswYWtMcUZERXYxNnQ5TGFyRF9BczV0ck1maUJsYmRCd3E1eGsyX3FXUGJ3TmpTelM4ZlVEX1Z4VEtXVWlrcS1TY3JQcndLU00wcERVdnNMTWpLNHNxZkxHbU8yNV9hOXhxYXdkaXl6SjJ5Nlhfc0M4OE9TWDQ?oc=5",
+  "source": "FXEmpire",
+  "feed": "Google News · Stock market",
+  "published": "2027-01-01T02:47:10Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "e8935eb9c960",
+  "title": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXMwMncyUWEyMlY4UU5ybThxMjloV081NjFBTmpoVk12aFFiSzFPel80OEt4SWJfNVJIR2Q1ZVJBZXpUT2NBWWJVbnN5bjVadkw5THVUcElsaEF6ZmVMU2N6RDJCbWJnVnJjNUNEam5vQUVJTGMteXNlTlJXN2RlLWQ1U3Y0SUxWcG5yX1YwX1VHb08yRnFobEVqRQ?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2027-01-01T02:43:16Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "9fc238c0b9c6",
+  "title": "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses?",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUXJCNnlUM2FTNEtrTFExNjJiV1FDV016eFpOOGZ5b19aNnFiTDZiejR4X0NNazdQdVdZQjRZdFdZazdNVUJuTGtwVWVRMXN6NnNQNzI3RFNsYmVjRWFhYUlCM3NIaEVLQURKNkJXTUxuMHVZeEtiM1VnUzMydDh2TGFkRWNuMWJCRzlBcDc1YVkzUkhuQ01NbUhwSlY1S3EtYm1fajUtZzBIUlo0SW9ZZDdQVFdwWG40OWxxT3Y0bzA4T2t2WF9LM1JCakxlTnU2aXFkOTg1RnRTMjZ5cy1kNWo0d0JYY1dqVVdtTTBRVHFQOE1zS1NlVU9vdFFoYlhrckHSAYcCQVVfeXFMTzYzV2xxSFUyMG9xQ1U4T05DVnpXeXFaVkg0NkJ2VEU0ZjlFZGdhc1JZcldZS0hkQ1RoSXIzVkNCXzdIQWFEVTV0NVF6dXBKY0MtX0I2STlMak44ZG9qQVgyZGxQWWJxa0stZ2plNnkyX3lRalRNSHRWb05CdDNFdnNjWlVqVTQ3TVdpWWJJTWJrTWFTd0JvUUNSUWtsT0hIU1lQdUNGRkxCbDY4Z0hiMkhOV1VwNFRkdy1ncVd3eHVHbEgwQWhxTUl1dnFhby1rTnFpMlNEVnh5Mkw1R0pRMjJUQTZIb2laNHZqLTM0UlVuVE1MOVBUeWpxRDV0eDlQbk5ESXhubms?oc=5",
+  "source": "Livemint",
+  "feed": "Google News · AI stocks",
+  "published": "2027-01-01T02:37:11Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "95f78ad38e03",
+  "title": "Asian AI stocks fall as Wall Street rises",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rYzBEYXJycllpTlp1d1BWSnJfMjlhZ0NCVUE5cUZyYUM4eE1GZzRQdjBZWXFKVjN4cEpjQkJQZkhiY0std0JwbHprNW42SlRUYUIxV0VPbEFSYmY0TV9HLWh4WGdMMFhVb1Zwa3lhSlYxeGZvNkVjazhOZ04xdw?oc=5",
+  "source": "Startup Fortune",
+  "feed": "Google News · AI stocks",
+  "published": "2027-01-01T02:27:06Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": true
+ },
+ {
+  "id": "f9c94abbc3ad",
+  "title": "Figma (FIG) Stock Fair Value Falls As Analysts Weigh AI Competition And Slowing Metrics",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTUNfWUJtRDFTRjg2OXFrVkJNTWFXempLZksyUmF6R0JlcERLRkdTM3Jzci1yUE9JQXc4cDkwdWpTRktDWFhhWV9uS0RSS3pMcnZwVmxEcGo5blBKRWlrcU90VHo3TjNOaUk3ZXFtSVczTERHYzZ1YWk4TlVhNFU0SzY3S1BXekNvSWJ5ZExwdUpfbXhwWWc?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2027-01-01T02:21:09Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "0a9e2a8d53c5",
+  "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+  "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+  "source": "New York Times",
+  "feed": "New York Times · Business",
+  "published": "2027-01-01T01:39:05Z",
+  "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+  "categories": [
+   "AI & Tech",
+   "Social & Consumer"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "389209d35f47",
+  "title": "Want $1,000 in Annual Dividend Income? Here's How Much AbbVie Stock You'd Need to Own",
+  "url": "https://www.fool.com/investing/2026/12/31/want-1000-in-annual-dividend-income-heres-how-much-abbvie-stock-youd-need-to-own/?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2027-01-01T01:20:02Z",
+  "summary": "This Dividend King is still a solid long-term investment.",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "dec76740338d",
+  "title": "US stocks stumble to end 2026, down for fourth straight day",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+  "source": "Reuters",
+  "feed": "Google News · Stock market",
+  "published": "2027-01-01T00:46:57Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "b377f3e2fcc0",
+  "title": "Dow Jones Futures: Stock Market Breaks Key Levels; Meta, SpaceX, Amazon, Tesla Near Buy Points To Start 2027",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZHdnRHEta1lkU1J3NWZRcTRiT1lpSGphcGtxQ3VrNkFKYm12WGhGbHFzQWVoVkU2Q0lFeS01TThES1VrdXJlVlgyeTd0Y01CZTJia3lFaUI5ZzNYVTdZLTd5anBwTHBRaVNWNEtfaWF2RFlOTF9jSkVEMlM4b0QzZXhlY1pIOE5qaE5MY0tzeG1lVkFuc0xWeFMtQzhpd1lEVE0tczdVUWFmTl9ueHRmYU1DazFnc21P?oc=5",
+  "source": "Investor's Business Daily",
+  "feed": "Google News · Stock market",
+  "published": "2027-01-01T00:38:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
   "id": "d2538820b9f9",
   "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUd5d19zeFFIWGQ1MU4wQVdzdWkyUmFLaXpXaDZVVWRDZHRWTEh5ekFWaDNHWFdhSG5PRnZuSm9vYU95bGFYTENGay1ZdGUycUJkSGZoQlRFNm0tVkNhb1NiNnhOeGRuTnNWcWtSeVY1Y3VMRFZjcG5iU2Y3N0NJVno1YTkyd2dBTTBibWlnVWl4RlVEOWFSNWZYbVdYdFBYUG5rUmNtR01mV3A3NkJz?oc=5",
