@@ -1,5 +1,155 @@
 [
  {
+  "id": "5dbe71f7e9bc",
+  "title": "Korean Stock Market Not a Bubble, U.S. Market Bubble Probability Over 70%",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYjdLNmlwbnREbTI4Ql8xR3R4a1QxX2NOUlBUTkVpNDFzQzhXNzdzTk9PaGN5bmpwSHVBWXJsbXNqdnZxVTU4SE50QkRfd0xJaFVvRThzOUs5WFVPUEhwb2FyVXhscE5ZaUJpMF9pN0t4ZUhrb2ZKQm9JSkRYSmtNdmx4WDBVcHhHX2pUZUhB?oc=5",
+  "source": "조선일보",
+  "feed": "Google News · Stock market",
+  "published": "2027-01-02T03:04:26Z",
+  "summary": "",
+  "categories": [
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "4bdc57aa7077",
+  "title": "Bitcoin Stalls Below $50,000 as Geopolitical Tensions Escalate",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVFB6YXk3SmZURkxSZlkxUFhtbUZYX3pGaUJuWElYYzZDMVB0SHd5N1JaR0REYnFEckVGMTBPX0dENTlkak9BczRLdVdsWnVFeE5UWjAyS1RMdl9tbzRlTmFOYW13OXJIY1laN1pCenBCMlBsemZSc0ZaX1VXSG0yNjR6NWJRTVgtUTFqSHZmOURvUDV1NDNXNV9GRjdBMXpQc1ZGc3NKSms3OEFXZUN1V0hoONIBuAFBVV95cUxNWDdKR0Q5c1ZxRm9sOVdXWDdiOUxxaUJUQzhjdzI4SUpnLVk4RTdmNzZ6bG1Kd3hMT3RrYkFEZ19Ea1VGTDU0RUxqLWkweEJpbzNJaVRKTWN5RmFzcGFnQTF5WWRobVJORVZMd3R5bWlYNklCSHA2cmxISGI1NDlXQ1VCX0xfeThRYlpJSjIyZjVjVFNjaU8weHY0eHNFcjZ1eDJuYmhmSVNnbGg4S01MejlHYXB4YUZW?oc=5",
+  "source": "Livemint",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2027-01-02T02:52:31Z",
+  "summary": "",
+  "categories": [
+   "Geopolitics",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "66568bd59cd6",
+  "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+  "url": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026?.tsrc=rss",
+  "source": "Yahoo Finance",
+  "feed": "Yahoo Finance · S&P 500 headlines",
+  "published": "2027-01-02T02:17:00Z",
+  "summary": "She walked away from Wall Street’s biggest winner.",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "0361e3cde1bf",
+  "title": "TIM's Billing AI Cuts Call Handling Time by 86%",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWkJVUEJvUWxSRUtHZE5ad3F0eS1rTVl3ZXA0ZkRGeUJiMjR0UUVnN3lfT2Q5X1ZSZjNCYUVIcjFNcG4tS2FqTENyM2JuWmdHVnRPSkNTaE4zbHV6blZhdGVjdDQ0SEYzeDJiZnBhX3JHby1RTGptOXFDbXhTeEMzS0FjLVJDOEQ1Wlk4ZW50VXdIcWh6NFA1YlpoUQ?oc=5",
+  "source": "The Motley Fool",
+  "feed": "Google News · AI stocks",
+  "published": "2027-01-02T02:04:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "a3a3e5c06403",
+  "title": "U.S. Energy Stocks Dominate AI Stocks; Should Investors Add “Oil Stocks” Again This Year as Iran Airstrikes Resume?",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ETGF6QVlCQjh2Zm85a1RFanZCVW81c1VRcUV6T0U2TTVFcktZNWtpTENYbUkwWnpoNFV4cnMyem9lUkw1RWRER0x3b25GRWVCQllv?oc=5",
+  "source": "매일경제",
+  "feed": "Google News · AI stocks",
+  "published": "2027-01-02T01:36:43Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Geopolitics",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "24ef7c99acdb",
+  "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
+  "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSE1MTnJ3My1iQ29yVlZYOGZWRzZzWWJTNE9BRGJ1bzJ4WE00aE9QR1BLODFzeThXVG5lZDVQYUtLQTViaXVBbUFuTHdrSk9aOVVFRmZxQ3E4UWR1Y0RnZG1DOEkwTlhDY1RBVHZkYkNIY3RuTUxpTWpiZFY2UEtmNk5mc3JXY1VnYnVCZy1nNWhtY3dnalNva1F6QWJJY250d2J6ZGNrcUR5eWFld2Rfbm8wMjhmeTFNcDFzUTZCamNIRUlRd0lnX01DVzJja19Nc0JIcXNIRlJRajRlLVdmMldHVmRiTVNYN3B4RHhHOS1MQ0RDYkgwZWc3RWhVR2VrLTFBMk5nckNWNzZmR3h5UTk4ZlN2Zw?oc=5",
+  "source": "The Globe and Mail",
+  "feed": "Google News · AI stocks",
+  "published": "2027-01-02T01:36:42Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "f586c305e6ab",
+  "title": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQR1MydW1EUFF1eUVCUEJxdm5GSFNKUXhjX0x5WmVRUUJsajdXVmdNQXF3aHVELWViMU1QYVgwekJzcTBDbU5wd3lQeFpLVzBQd3c1cDM2ZF9GNEVNeWNndkZQZ2xoNG5vSlhldTk1NHY4VWJrTGpwUFhZWEE4Q2RHVXlzU2M?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2027-01-02T01:28:56Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "ad814cdec636",
+  "title": "Will AI Server Demand Change Dell Stock Narrative",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbzJwa3JXSE1wNXdCbTBKNXZKby1JdUF5WWpEcWNfWVhHNGE2R1YzVEFFTVRxYmQ0S3hYYWlwcTJpY0JldVk3NDd5UXp3cjdJTmpKRVRKdDJLLXJOV1l1RDVTS19ZTFRrN0I5XzdiLUxtN2o1NUVnWkdJem5qTnowR2txU0t3dmVINjQ1MTRFMHlhLUR6SVdr?oc=5",
+  "source": "Yahoo Finance",
+  "feed": "Google News · AI stocks",
+  "published": "2027-01-02T01:28:55Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "1dc2704d7d2f",
+  "title": "Iran War 2.0: “This Cancer Must Be Eradicated” — Trump Reignites the Middle East Powder Keg",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmFrVDNwUlhqQmdObVFjcXJuVG85dTdOa2NzNzdFZDN6Q203NzVpbHc2RF9FVHQ2ZWtaenlUVUdWOU1qOHhSX3dYR29iX0tEdDBvMWVZRGkwOWpNOEpmQ3dqdVVueG5uNVFfMXBQWjlyLVN6TW84TDRiNFZqRWdxYk9qWlNFX0lyU1ZROElYcw?oc=5",
+  "source": "The Dark Side Of The Boom",
+  "feed": "Google News · Geopolitics markets",
+  "published": "2027-01-02T01:24:51Z",
+  "summary": "",
+  "categories": [
+   "Politics & Policy",
+   "Geopolitics"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "667eab7624d1",
+  "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUHNDQVlxUHA1d1JCZkZiM0tRMk1GeWZqYTNrVUtHVlFwQXVBZmRmamd6SU9ScV9odkpBbGdKbWRYVTJueExOeTB0SnJiRkRGVEJRV2FidWQxUk0xU1k1Ulo3dXFGUks5WDhmYjRIc0tQbWNMRXg5cHJHMU5XZkFqc3dwQlpZdnRqVFlpNFZrd2h4ZmFjczdXbTcyUnlBUENwYks3cDNDanlwS21GclB3U09fT3BHNE52QnVVVzZmMHFaTHpfYWJlTmthMDlPSmdic2R0UEUzRDlncHo1?oc=5",
+  "source": "The Motley Fool",
+  "feed": "Google News · Stock market",
+  "published": "2027-01-02T01:21:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech"
+  ],
+  "good_news": false
+ },
+ {
+  "id": "f6493ebc74a4",
+  "title": "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRFJoYTYwZktYdW1LZmEyQkxuRWxzdXdFVUt2cFpzYXF3LXZ0TzZ6MGZCbmpOREQwZE51MVpfU0FUdllpUjh6eFhfNldpaWhoVF9WNjhZQWJIOWswMzVSLXJ1bHczbFZDN194T05FRHp5Wkc0ZGdNekVLQ3V6NU1LeFkzaHF6aXRfVVl5eGxSUXZJamhoTklybzlkaWl5QjkyNnBPZElSMjFLUkVPNDFLTkdVRVp4NUFs?oc=5",
+  "source": "The Motley Fool",
+  "feed": "Google News · Stock market",
+  "published": "2027-01-02T01:04:00Z",
+  "summary": "",
+  "categories": [
+   "AI & Tech",
+   "Markets & Earnings"
+  ],
+  "good_news": false
+ },
+ {
   "id": "710fbaf8fb6a",
   "title": "Trump says the U.S. has launched airstrikes against Iran",
   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
